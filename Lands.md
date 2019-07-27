@@ -4,5 +4,5 @@ The HyperRogue world is divided into different **lands**, which are separated fr
 
 > This list is currently missing some items. You can help by expanding it.
 
-- [Crossroads I](Crossroads_I)
+- [Crossroads I](Crossroads-I)
 - [Clearing](Clearing)
