@@ -20,3 +20,7 @@ Although simple strategically, excellent tactical awareness is necessary to do w
 - Avoid the boundary between the clearing and the overgrown woods to prevent other mutant ivies from entering it. If one does, run.
 - Always be aware of where the center of the horodisk is by tracing ancestor sequences with your eyes. When collecting treasure, move steadily towards the center, even if it means occasionally destroying mutant fruit (since more will spawn). This will prevent the mutant ivy from wrapping around you. If it starts to wrap around, keep moving towards the center until you hit an ancestor killing the part that wrapped around you, or run straight away. When leaving the clearing run straight away from the ivy until you return to the overgrown woods. This should be simple since you are faster than it while in the clearing.
 - Do not hesitate. You must commit to fighting or fleeing. If you linger, the ivy will quickly start surrounding you, and by the time you realize it is defeating you, it is impossible to escape. The Giant Fox defines freedom as getting tasty food for little effort, but the Rogue's freedom is dependent on having control over their destiny, acting instead of being acted upon, even in relation to the infinite.
+
+### History
+
+The Clearing was introduced in HyperRogue [version 8.1](Versions#8.1).
