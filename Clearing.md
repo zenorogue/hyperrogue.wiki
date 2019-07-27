@@ -1,21 +1,21 @@
-The **Clearing** is a subland of the [Overgrown Woods](Overgrown Woods). It is unlocked by collecting 5 [mutant samplings](Overgrown Woods). The treasure is the **mutant fruit**, and the native orb is the [orb of freedom](Orb of freedom).
+The **Clearing** is a subland of the [Overgrown Woods](Overgrown_Woods). It is unlocked by collecting 5 [mutant samplings](Overgrown-Woods). The treasure is the **mutant fruit**, and the native orb is the [orb of freedom](Orb-of-freedom).
 
 The land is shaped like a horodisk, and the boundary between it and the Overgrown Forest consists of [trees](Trees). All cells in the clearing are identical floor cells. Mutant fruit disappear when not adjacent to a mutant ivy segment.
 
 ### Natives
 
 - **Great Fox**: A basic enemy.
-- **Mutant Ivy of the Clearing**: The mutant ivy of the clearing is essentially a [mutant ivy](Overgrown Woods#Natives), but with one difference. This mutant ivy has no root. Rather, every segment has an infinite sequence of ancestors (but only a finite number of descendants). This sequence of ancestors approaches the ideal center of the clearing, and so colloquially one may speak of the "root" of the clearing being at this ideal point. No root cell actually exists, however, since mutant ivy roots can only spawn in the Overgrown Woods proper. Every clearing has only has one native mutant ivy.
+- **Mutant Ivy of the Clearing**: The mutant ivy of the clearing is essentially a [mutant ivy](Overgrown-Woods#Natives), but with one difference. This mutant ivy has no root. Rather, every segment has an infinite sequence of ancestors (but only a finite number of descendants). This sequence of ancestors approaches the ideal center of the clearing, and so colloquially one may speak of the "root" of the clearing being at this ideal point. No root cell actually exists, however, since mutant ivy roots can only spawn in the Overgrown Woods proper. Every clearing has only has one native mutant ivy.
 
 ### Unlocks and Achievements
 
-Each mutant fruit gives you one point. Collecting 10 mutant fruit unlocks the [orb of freedom](Orb of freedom] in the clearing and crossroads, and collecting 25 mutant fruits unlocks it globally. Killing segments of the mutant ivy do not count towards your kills.
+Each mutant fruit gives you one point. Collecting 10 mutant fruit unlocks the [orb of freedom](Orb-of-freedom) in the clearing and crossroads, and collecting 25 mutant fruits unlocks it globally. Killing segments of the mutant ivy do not count towards your kills.
 
 ### Strategy and Tactics
 
 Although simple strategically, excellent tactical awareness is necessary to do well in the Clearing.
 
-- When entering the clearing, use a [forest troll](Overgrown Woods#Natives) to block the path back to the overgrown woods.
+- When entering the clearing, use a [forest troll](Overgrown-Woods#Natives) to block the path back to the overgrown woods.
 - If forest trolls leak into the clearing, kill them on unmarked cells. This will give you a temporary positional advantage.
 - Avoid the boundary between the clearing and the overgrown woods to prevent other mutant ivies from entering it. If one does, run.
 - Always be aware of where the center of the horodisk is by tracing ancestor sequences with your eyes. When collecting treasure, move steadily towards the center, even if it means occasionally destroying mutant fruit (since more will spawn). This will prevent the mutant ivy from wrapping around you. If it starts to wrap around, keep moving towards the center until you hit an ancestor killing the part that wrapped around you, or run straight away. When leaving the clearing run straight away from the ivy until you return to the overgrown woods. This should be simple since you are faster than it while in the clearing.
