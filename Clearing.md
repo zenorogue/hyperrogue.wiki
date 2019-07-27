@@ -4,7 +4,7 @@ The land is shaped like a [horodisk](Horocycle), and the boundary between it and
 
 ### Natives
 
-- **Great Fox**: A basic enemy.
+- **Giant Fox**: A basic enemy.
 - **Mutant Ivy of the Clearing**: The mutant ivy of the clearing is essentially a [mutant ivy](Overgrown-Woods#Natives), but with one difference. This mutant ivy has no root. Rather, every segment has an infinite sequence of ancestors (but only a finite number of descendants). This sequence of ancestors approaches the ideal center of the clearing, and so colloquially one may speak of the "root" of the clearing being at this ideal point. No root cell actually exists, however, since mutant ivy roots can only spawn in the Overgrown Woods proper. Every clearing has only has one native mutant ivy.
 
 ### Unlocks and Achievements
@@ -19,4 +19,4 @@ Although simple strategically, excellent tactical awareness is necessary to do w
 - If forest trolls leak into the clearing, kill them on unmarked cells. This will give you a temporary positional advantage.
 - Avoid the boundary between the clearing and the overgrown woods to prevent other mutant ivies from entering it. If one does, run.
 - Always be aware of where the center of the horodisk is by tracing ancestor sequences with your eyes. When collecting treasure, move steadily towards the center, even if it means occasionally destroying mutant fruit (since more will spawn). This will prevent the mutant ivy from wrapping around you. If it starts to wrap around, keep moving towards the center until you hit an ancestor killing the part that wrapped around you, or run straight away. When leaving the clearing run straight away from the ivy until you return to the overgrown woods. This should be simple since you are faster than it while in the clearing.
-- Do not hesitate. You must commit to fighting or fleeing. If you linger, the ivy will quickly start surrounding you, and by the time you realize it is defeating you, it is impossible to escape. The Great Fox defines freedom as getting tasty food for little effort, but the Rogue's freedom is dependent on having control over their destiny, acting instead of being acted upon, even in relation to the infinite.
+- Do not hesitate. You must commit to fighting or fleeing. If you linger, the ivy will quickly start surrounding you, and by the time you realize it is defeating you, it is impossible to escape. The Giant Fox defines freedom as getting tasty food for little effort, but the Rogue's freedom is dependent on having control over their destiny, acting instead of being acted upon, even in relation to the infinite.
