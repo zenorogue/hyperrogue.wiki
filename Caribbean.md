@@ -21,4 +21,4 @@ Each pirate treasure gives you one point. Collecting 10 pirate treasure unlocks 
 
 ### History
 
-The Caribbean was introduced in HyperRogue [version ?](Versions#).
+The Caribbean was introduced in HyperRogue [version 7.0](Versions#7.0).
