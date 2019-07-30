@@ -1,4 +1,4 @@
-The **Clearing** is a [subland](Lands) of the [Overgrown Woods](Overgrown-Woods). It is unlocked by collecting 5 [mutant samplings](Overgrown-Woods). The treasure is the **mutant fruit**, and the native orb is the [orb of freedom](Orb-of-freedom).
+The **Clearing** is a [subland](Lands) of the [Overgrown Woods](Overgrown-Woods). It is unlocked by collecting 5 [mutant saplings](Overgrown-Woods). The treasure is the **mutant fruit**, and the native orb is the [orb of freedom](Orb-of-freedom).
 
 <a href="https://i.imgur.com/dMRPTx8.jpg"><img src = "https://i.imgur.com/dMRPTx8.jpg" width=400px align="right"/></a>
 
