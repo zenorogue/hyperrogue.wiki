@@ -16,7 +16,7 @@ Hyperbolic geometry is the default geometry that HyperRogue starts with, its nam
 Hyperbolic geometry differs from regular Euclidean geometry in many ways, including:
 * The angles on the inside of any polygon add up to (n - 2) ⋅ 180° minus a value proportional to the area of the polygon.
 * As a circle grows, its circumference and area both grow exponentially.
-* The limit as a circle grows to infinity is a [horocycle](Horocycles).
+* The limit as a circle grows to infinity is a [horocycle](Shapes#Horocycles).
 
 The exponential growth in the circumference of a circle, and in the surface area of a sphere means that as things move away from you, the speed at which they appear to shrink doesn't slow down like it does in Euclidean or spherical geometry. It also means that it's very easy to get lost if you walk too far from a given point, and you can't see it anymore.
 
