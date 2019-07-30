@@ -1,6 +1,6 @@
 The **Clearing** is a [subland](Lands) of the [Overgrown Woods](Overgrown-Woods). It is unlocked by collecting 5 [mutant samplings](Overgrown-Woods). The treasure is the **mutant fruit**, and the native orb is the [orb of freedom](Orb-of-freedom).
 
-<img src = "https://i.imgur.com/dMRPTx8.jpg" width=400px align="right"/>
+<a href="https://i.imgur.com/dMRPTx8.jpg"><img src = "https://i.imgur.com/dMRPTx8.jpg" width=400px align="right"/></a>
 
 The land is shaped like a [horodisk](Horocycle), and the boundary between it and the Overgrown Forest consists of [trees](Trees). All cells in the clearing are identical floor cells. Mutant fruit disappear when not adjacent to a mutant ivy segment.
 
