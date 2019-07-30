@@ -2,7 +2,7 @@ The **Clearing** is a [subland](Lands) of the [Overgrown Woods](Overgrown-Woods)
 
 <a href="https://i.imgur.com/dMRPTx8.jpg"><img src = "https://i.imgur.com/dMRPTx8.jpg" width=400px align="right"/></a>
 
-The land is shaped like a [horodisk](Horocycle), and the boundary between it and the Overgrown Forest consists of [trees](Trees). All cells in the clearing are identical floor cells. Mutant fruit disappear when not adjacent to a mutant ivy segment.
+The land is shaped like a [horodisk](Shapes#horocycles), and the boundary between it and the Overgrown Forest consists of [trees](Trees). All cells in the clearing are identical floor cells. Mutant fruit disappear when not adjacent to a mutant ivy segment.
 
 ### Natives
 
