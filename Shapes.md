@@ -1,13 +1,18 @@
 Hyperbolic geometry includes many shapes from Euclidean geometry, but there are also some structures that are unique to it.
 
+### Circles
+Circles are a familiar shape from Euclidean geometry. In hyperbolic geometry, they have an interesting property: the area of a circle will grow like the hyperbolic sine of the radius, where in Euclidean geometry they grow like the square of the radius. The hyperbolic sine is roughly exponential, so a circle in hyperbolic geometry will be much, much bigger than the same-sized circle in Euclidean geometry. This makes it very difficult to go to the center of a circle, because a slight divergence will send you very far away from the center.
+
+Lands which involve circles include:
+* Camelot
+* Icy Land
+
 ### Horocycles
-A **horocycle** is a hyperbolic circle with an infinite radius. A horocycle can also be defined as an equidistant curve that is infinitely far away from its guiding line.
+A **horocycle** is a hyperbolic circle with an infinite radius. A horocycle can also be defined as an equidistant curve that is infinitely far away from its guiding line. Technically, "horocycle" refers to the boundary of the shape. The whole shape, including the inside, is called a **horodisk**.
 
-As a circle's radius grows, the curvature of its boundary approaches 0. In Euclidean geometry, this means an infinitely large circle appears to be a line. But in Hyperbolic geometry, space has negative curvature, so the boundary will still appear to curve, resulting in a horocycle.
+As a circle's radius grows, the curvature of its boundary approaches 0. In Euclidean geometry, this means an infinitely large circle appears to be a line. But in Hyperbolic geometry, space has negative curvature, so the boundary will still appear to curve. This curve is called a horocycle.
 
-Although horocycles are infinite in size, it is difficult to continue heading towards the center, because there are more directions heading outwards than inwards.
-
-Technically, "horocycle" refers to the boundary of the shape. The whole shape, including the inside, is called a **horodisk**.
+Horocycles are similar to circles in the sense that it's very hard to continue to head towards its center.
 
 Lands which involve horocycles include:
 * Temple of Cthulhu
@@ -16,7 +21,7 @@ Lands which involve horocycles include:
 
 ### Equidistant Curves
 
-**Equidistant Curves**, also known as equidistants or hypercycles, are paths in hyperbolic geometry that maintain a constant distance away from a guiding line.
+**Equidistant Curves**, also known as equidistants or hypercycles, are paths in hyperbolic geometry that maintain a constant distance away from a guiding line. An equidistant curve which is infinitely far away from its guiding line is a horocycle.
 
 In Euclidean geometry, these paths are lines, and thus have the same length as the guiding line. In this way, you can match speed with someone and follow them indefinitely along a parallel path. But in hyperbolic geometry, these paths are curves, not lines, so if you're following someone in this way, you'll inevitably fall behind. The only way to maintain a constant distance would be to follow in their footsteps.
 
