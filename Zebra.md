@@ -1,5 +1,5 @@
 The **Zebra** is an intermediate land which is unlocked by collecting 30 treasures, 10 of them being [phoenix feathers](https://github.com/zenorogue/hyperrogue/wiki/Land-of-Eternal-Motion). The treasure is the **onyx**, and the native orb is the **orb of the frog**.
-![Zebra](https://i.imgur.com/1tfP71n.png)
+<a href="https://i.imgur.com/1tfP71n.png"><img src = "https://i.imgur.com/1tfP71n.png" width=400px align="right"/></a>
 In the Zebra, tiles are alternating [trapdoors](https://github.com/zenorogue/hyperrogue/wiki/Walls#trapdoor) or regular tiles in the Zebra pattern.
 ### Natives
 * **Striped dog**: Basic enemy. Spawn rate is very high. Killing increases treasure spawn rate.
