@@ -1,5 +1,5 @@
 The **Land of Eternal Motion**, or **LoEM** for short, is a starter land which is unlocked from the start of the game. The treasure is the **phoenix feather**, and the native orb is the [orb of safety](https://github.com/zenorogue/hyperrogue/wiki/Orb-of-safety).
-![Land of Eternal Motion](https://i.imgur.com/24ozYjn.png)
+
 In the Land of Eternal Motion, all tiles are [trapdoors](https://github.com/zenorogue/hyperrogue/wiki/Walls#trapdoor), making it impossible to stay in place.You have to use the chasms you leave behind to your advantage.
 ### Natives
 * **Running dog**: A basic enemy. The only enemy that appears in the Land of Eternal Motion. Killing increases treasure spawn rate.
