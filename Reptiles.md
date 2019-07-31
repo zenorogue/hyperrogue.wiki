@@ -2,12 +2,17 @@
 
 ## Reptile
 
-The Reptile is the native enemy of Reptiles.  The Reptile is special in that when it ends up in water or a chasm it will disappear and replace the tile with a [Reptile Floor](https://github.com/zenorogue/hyperrogue/wiki/Reptiles#Reptile).  The new Reptile Floor will start with a life span of 212 turns before it reverts back into a Reptile.  A Reptile will not avoid chasms as other enemies do.  They will often become Reptile Floor trying to reach the player.
+The Reptile is the native enemy of Reptiles.  The Reptile is special in that when is in a water tile or a chasm it will disappear and replace the tile with a Reptile Bridge, if it was water, or a [Reptile Floor](https://github.com/zenorogue/hyperrogue/wiki/Reptiles#Reptile) if it was a chasm.  The new tile will start with a life span of 249 turns before it reverts back into a Reptile.  A Reptile will not avoid chasms or water as other enemies do.  They will often become Reptile Floor trying to reach the player.
 
-Reptiles, like [Skeletons](https://github.com/zenorogue/hyperrogue/wiki/Skeleton), cannot be killed with a direct attack.  Instead attacking a Reptile will stun it and knock it back a tile (if the appropriate tile is not occupied by a wall or enemy).
+Reptiles, like [Skeletons](https://github.com/zenorogue/hyperrogue/wiki/Skeleton), cannot be killed with a direct attack.  Instead attacking a Reptile will stun it for six turns and knock it back a tile (if the appropriate tile is not occupied by a wall, boat or enemy).  Although Reptiles cannot be knocked backwards into a boat they will walk onto a boat if it is in their path.
 
-Reptiles can be killed with an [Orb of Flash](https://github.com/zenorogue/hyperrogue/wiki/Orb-of-Flash).
 The [Orb of Thorns](https://github.com/zenorogue/hyperrogue/wiki/Orb-of-Thorns) will stun Reptiles but will not knock them back.
+
+Since Reptiles can only be stunned by an attack and cannot be killed with chasms or water Reptiles can be pretty hard to kill. There are, however, a couple of ways to kill a reptile:
+
+- Reptiles will be killed with an [Orb of Flash](https://github.com/zenorogue/hyperrogue/wiki/Orb-of-Flash) or an [Orb of Storms](https://github.com/zenorogue/hyperrogue/wiki/Orb-of-Storms).
+
+- Reptiles will die if pushed into a [Eternal Fire](https://github.com/zenorogue/hyperrogue/wiki/Eternal-Fire).
 
 ## Mechanics
 
