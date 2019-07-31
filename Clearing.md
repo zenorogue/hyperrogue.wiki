@@ -6,7 +6,7 @@ The land is shaped like a [horodisk](Shapes#horocycles), and the boundary betwee
 
 ### Natives
 
-- **Giant Fox**: A basic enemy. Killing increases treasure spawnrate.
+- **Giant Fox**: A basic enemy. Killing increases treasure spawn rate.
 - **Mutant Ivy of the Clearing**: The mutant ivy of the clearing is essentially a [mutant ivy](Overgrown-Woods#Natives), but with one difference. This mutant ivy has no root. Rather, every segment has an infinite sequence of ancestors (but only a finite number of descendants). This sequence of ancestors approaches the ideal center of the clearing, and so colloquially one may speak of the "root" of the clearing being at this ideal point. No root cell actually exists, however, since mutant ivy roots can only spawn in the Overgrown Woods proper. Every clearing only has one native mutant ivy.
 
 ### Unlocks and Achievements
