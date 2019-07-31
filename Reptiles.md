@@ -19,7 +19,7 @@ Since Reptiles can only be stunned by an attack and cannot be killed with chasms
 
 - Reptiles can be killed with orbs. [Orb of Flash](https://github.com/zenorogue/hyperrogue/wiki/Orb-of-Flash), [Orb of Storms](https://github.com/zenorogue/hyperrogue/wiki/Orb-of-Storms), and [Orb of Mind](https://github.com/zenorogue/hyperrogue/wiki/Orb-of-Storms) will all kill reptiles.
 
-- Reptiles will die if pushed into a [Eternal Fire](https://github.com/zenorogue/hyperrogue/wiki/Eternal-Fire).
+- Reptiles will die if pushed into a [Fire](https://github.com/zenorogue/hyperrogue/wiki/Fire).
 
 ## Mechanics
 
