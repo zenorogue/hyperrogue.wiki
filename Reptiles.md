@@ -1,6 +1,10 @@
-**Reptiles** is a land unlocked by collecting at least 30 treasures and at least 10 [Elixir's of Life](https://github.com/zenorogue/hyperrogue/wiki/Alchemists-Lab).  It's treasure is the **dodecahedron** and it's native orb is the [Orb of Vaulting](https://github.com/zenorogue/hyperrogue/wiki/Orb-of-Vaulting).  The only enemy naturally appearing in Reptiles is [Reptile](https://github.com/zenorogue/hyperrogue/wiki/Reptiles#Reptile).
+<a href="https://imgur.com/jki0Fp8"><img src = "https://i.imgur.com/jki0Fp8.png" width=300px align="left"/></a>
+
+**Reptiles** is an intermediate land unlocked by collecting at least 30 treasures and at least 10 [Elixir's of Life](https://github.com/zenorogue/hyperrogue/wiki/Alchemists-Lab).  It's treasure is the **dodecahedron** (Represented by `]` in ASCII mode) and it's native orb is the [Orb of Vaulting](https://github.com/zenorogue/hyperrogue/wiki/Orb-of-Vaulting).  The only enemy naturally appearing in Reptiles is [Reptile](https://github.com/zenorogue/hyperrogue/wiki/Reptiles#Reptile).
 
 ## Reptile
+
+<a href="https://imgur.com/Sa6j0tL"><img src = "https://i.imgur.com/Sa6j0tL.png" width=200px align="right"/></a>
 
 > *These Reptiles are quite strange creatures. They spend most of their lives sleeping as floors that other creatures walk on.  Sometimes they wake up to hunt their prey, but they will happily go back to sleep if they happen to move into a hole in their way.  Your attacks do not kill the Reptiles, but you can push and stun them*
 
@@ -13,13 +17,13 @@ The [Orb of Thorns](https://github.com/zenorogue/hyperrogue/wiki/Orb-of-Thorns) 
 
 Since Reptiles can only be stunned by an attack and cannot be killed with chasms or water Reptiles can be pretty hard to kill. There are, however, a couple of ways to kill a reptile:
 
-- Reptiles will be killed with an [Orb of Flash](https://github.com/zenorogue/hyperrogue/wiki/Orb-of-Flash) or an [Orb of Storms](https://github.com/zenorogue/hyperrogue/wiki/Orb-of-Storms).
+- Reptiles can be killed with orbs. [Orb of Flash](https://github.com/zenorogue/hyperrogue/wiki/Orb-of-Flash), [Orb of Storms](https://github.com/zenorogue/hyperrogue/wiki/Orb-of-Storms), and [Orb of Mind](https://github.com/zenorogue/hyperrogue/wiki/Orb-of-Storms) will all kill reptiles.
 
 - Reptiles will die if pushed into a [Eternal Fire](https://github.com/zenorogue/hyperrogue/wiki/Eternal-Fire).
 
 ## Mechanics
 
-**Reptiles** is made up of two different walk-able floor tiles and interspersed with chasms.  Two floor tiles are the **Reptile Floor** and another unnamed tile with no special properties.  The two tiles are visually distinct with the reptile floor having two black dots that resemble eyes.
+**Reptiles** is made up of two different walk-able floor tiles and interspersed with chasms.  Two floor tiles are the **Reptile Floor** and another unnamed tile with no special properties.  The two tiles are visually distinct with the reptile floor having two black dots that resemble eyes.  The Reptile floor is also notably thinner when viewed in Escher/3D or Plain/3D.
 
 After a set number of turns a Reptile Floor will become a chasm, spawning a new Reptile. You can tell how many turns are left until this happens by hovering over the tile.  Tiles with less than 5 turns left will begin to flash red and a tile that will become a reptile on the next turn will flash yellow.
 
@@ -36,6 +40,22 @@ However you can also:
 * Use an [Orb of Teleport](https://github.com/zenorogue/hyperrogue/wiki/Orb-of-Teleport) to teleport to the location.
 
 * Use an [Orb of Space](https://github.com/zenorogue/hyperrogue/wiki/Orb-of-Space) to bring the dodecahedron to your location.
+
+## Tile Colors
+
+<a href="https://i.imgur.com/bx0Hxa7.png"><img src = "https://i.imgur.com/bx0Hxa7.png" width=300px align="right"/></a>
+
+Tiles in Reptiles have differing color depending on their location.  The color has very little mechanical effect, but can be used for navigation since it follows a predictable pattern.  There floor is colored with 4 colors.
+
+ - Orange:  Used only for heptagons.
+
+ - Green: Used only for hexagons.
+
+ - White: Used only for hexagons.
+
+ - Grey: Used only for hexagons.  Dodecahedra will only spawn on grey tiles.  Chasms and Reptile Floor will not appear in locations that would be colored grey.
+
+The coloration of the 7 hexagons around a heptagon will always be in the following order, going clockwise:  black, green, green, white, white, white, green.
 
 ## Trivia
 
