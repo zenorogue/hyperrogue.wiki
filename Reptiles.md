@@ -2,6 +2,9 @@
 
 ## Reptile
 
+> *These Reptiles are quite strange creatures. They spend most of their lives sleeping as floors that other creatures walk on.  Sometimes they wake up to hunt their prey, but they will happily go back to sleep if they happen to move into a hole in their way.  Your attacks do not kill the Reptiles, but you can push and stun them*
+
+
 The Reptile is the native enemy of Reptiles.  The Reptile is special in that when is in a water tile or a chasm it will disappear and replace the tile with a Reptile Bridge, if it was water, or a [Reptile Floor](https://github.com/zenorogue/hyperrogue/wiki/Reptiles#Reptile) if it was a chasm.  The new tile will start with a life span of 249 turns before it reverts back into a Reptile.  A Reptile will not avoid chasms or water as other enemies do.  They will often become Reptile Floor trying to reach the player.
 
 Reptiles, like [Skeletons](https://github.com/zenorogue/hyperrogue/wiki/Skeleton), cannot be killed with a direct attack.  Instead attacking a Reptile will stun it for six turns and knock it back a tile (if the appropriate tile is not occupied by a wall, boat or enemy).  Although Reptiles cannot be knocked backwards into a boat they will walk onto a boat if it is in their path.
