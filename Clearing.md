@@ -1,13 +1,27 @@
-The **Clearing** is a [subland](Lands) of the [Overgrown Woods](Overgrown-Woods). It is unlocked by collecting 5 [mutant saplings](Overgrown-Woods). The treasure is the **mutant fruit**, and the native orb is the [orb of freedom](Orb-of-freedom).
-
 <a href="https://i.imgur.com/CfrcUFd.png"><img src = "https://i.imgur.com/CfrcUFd.png" width=400px align="right"/></a>
+
+> A clearing in the Overgrown Woods. Obviously this gives the Mutant Ivies an infinite space to grow ...
+
+The **Clearing** is a [subland](Lands) of the [Overgrown Woods](Overgrown-Woods). It is unlocked by collecting 5 [mutant saplings](Overgrown-Woods). The treasure is the **mutant fruit** (`%` in ASCII), and the native orb is the [orb of freedom](Orb-of-freedom).
 
 The land is shaped like a [horodisk](Shapes#horocycles), and the boundary between it and the Overgrown Forest consists of [trees](Trees). All cells in the clearing are identical floor cells. Mutant fruit disappear when not adjacent to a mutant ivy segment.
 
 ### Natives
 
-- **Giant Fox**: A basic enemy. Killing increases treasure spawn rate.
-- **Mutant Ivy of the Clearing**: The mutant ivy of the clearing is essentially a [mutant ivy](Overgrown-Woods#Natives), but with one difference. This mutant ivy has no root. Rather, every segment has an infinite sequence of ancestors (but only a finite number of descendants). This sequence of ancestors approaches the ideal center of the clearing, and so colloquially one may speak of the "root" of the clearing being at this ideal point. No root cell actually exists, however, since mutant ivy roots can only spawn in the Overgrown Woods proper. Every clearing only has one native mutant ivy.
+<a href="https://i.imgur.com/CfrcUFd.png"><img src = "https://i.imgur.com/82YuchX.png" width=200px align="left"/></a>
+
+#### Giant Fox
+
+> *What is freedom for you? A situation where you can walk wherever you want? Or a situation when you do not have to work, since you have as much tasty food as you want?*
+> *Well, this creature has chosen the second option.  It won't be happy if you destroy its prison.*
+
+The giant fox is a basic enemy. Killing them increases treasure spawn rate in the Clearing.
+
+#### Mutant Ivy of the Clearing
+
+The mutant ivy of the clearing is essentially a [mutant ivy](Overgrown-Woods#Natives), but with one difference. This mutant ivy has no root. Rather, every segment has an infinite sequence of ancestors (but only a finite number of descendants). This sequence of ancestors approaches the ideal center of the clearing, and so colloquially one may speak of the "root" of the clearing being at this ideal point. No root cell actually exists, however, since mutant ivy roots can only spawn in the Overgrown Woods proper. Every clearing only has one native mutant ivy.
+
+Since the Clearing is not technically in the Overgrown Woods, both Ivies and the Mutant Ivy of the Clearing cannot grow on heptagons in the Clearing.
 
 ### Unlocks and Achievements
 
