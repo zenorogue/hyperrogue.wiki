@@ -40,7 +40,7 @@ When you pick up a turquoise just run for the gap in between two of the spawned 
 
 For this strategy you need to be careful what turquoise you pick up.  You want to only pick up turquoise that are on a heptagon (the heptagons are the darker tiles in the hunting grounds) such that the two dogs guarding it are adjacent.  These will not appear until you have already collected a turquoise so you must use a different strategy to pick up that one.
 
-<a href="https://imgur.com/a/IVydm6u"><img src = "https://media.giphy.com/media/kd3pKeRlozKiPrtNYG/giphy.gif" width = 200px align="right"/></a>
+<a href="https://gph.is/g/Zynr7wv"><img src = "https://media.giphy.com/media/ehJ1kx2ttaBjhwrqAk/giphy.gif" width = 200px align="right"/></a>
 
 Once you pick up the turquoise the two dogs guarding it will move adjacent to you.  At this point step off the heptagon onto the hexagon *furthest from the two dogs*.  If you step onto a different hexagon that is closer to one than the other this will not work.  Since there is only one tile adjacent to both this furthest hexagon and the positions of the two dogs (that tile being the heptagon) only one of the dogs can can follow you and the other is forced to lag behind.  Now you can and should kill both the dogs.  Once those dogs have been killed run directly towards the closest hunting dog.  In the other strategy you run towards the gaps because if you ran towards a dog you would be pinned between the dogs that were guarding the turquoise and the dogs in the ring.  But since you killed the dogs guarding the turquoise you can kill the dog in the ring making a large enough gap for you to escape.
 
