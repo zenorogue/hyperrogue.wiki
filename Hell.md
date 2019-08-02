@@ -8,7 +8,7 @@ Hell is a land unlocked by collecting 10 treasures in 9 different lands.  It's t
 
 <a href="https://imgur.com/a/uS38JD0"><img src = "https://i.imgur.com/vJOype7.png" width=200px align="right"/></a>
 
-## Lesser Demon
+### Lesser Demon
 
 > These creatures are slow but they often appear in large numbers.
 
@@ -18,7 +18,7 @@ Lesser Demons cannot drown and will instead become [Demon Sharks](Cocytus#Demon-
 
 <a href="https://imgur.com/a/rHGirjp"><img src="https://i.imgur.com/A1DqvzB.png" width=200px align="right"/></a>
 
-## Greater Demon
+### Greater Demon
 
 > These creatures are slow but very powerful ... more powerful than you.  You need some more experience in demon fighting before you will be able to defeat them. Even then you will be able to slay this one but more powerful demons will come...
 
