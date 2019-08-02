@@ -55,7 +55,7 @@ Tiles in Reptiles have differing color depending on their location.  The color h
 
  - Grey: Used only for hexagons.  Dodecahedra will only spawn on grey tiles.  Chasms and Reptile Floor will not appear in locations that would be colored grey.
 
-The coloration of the 7 hexagons around a heptagon will always be in the following order, going clockwise:  black, green, green, white, white, white, green.
+The coloration of the 7 hexagons around a heptagon will always be in the following order, going clockwise:  grey, green, green, white, white, white, green.
 
 ## Trivia
 
