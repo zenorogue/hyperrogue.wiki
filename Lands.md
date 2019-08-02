@@ -7,4 +7,4 @@ The HyperRogue world is divided into different **lands**, which are separated fr
 - [Crossroads](Crossroads)
 - [Caribbean](Caribbean)
 - [Clearing](Clearing)
-- [Land of eternal motion](Land of Eternal Motion)
+- [Land of eternal motion](Land-of-Eternal-Motion)
