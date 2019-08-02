@@ -1,6 +1,6 @@
 <a href="https://i.imgur.com/Nlq5QOK.png"><img src = "https://i.imgur.com/Nlq5QOK.png" width=400px align="right"/></a>
 
-The **Crossroads** is the first [hub land](hub-land). It has no native creatures or treasures (until the [Hyperstone Quest](Hyperstone-Quest)). It is unlocked from the beginning of the game.
+The **Crossroads** is the first [hub land](Hub-lands). It has no native creatures or treasures (until the [Hyperstone Quest](Hyperstone-Quest)). It is unlocked from the beginning of the game.
 
 Despite being empty, the Crossroads is far from a boring place. The hyperbolic plane can be divided by lines such that every region has infinitely many neighbors, compared to a maximum of one in spherical geometry and two in Euclidean geometry. Lands in HyperRogue normally do border an infinite number of lands, but in the Crossroads the neighbors are more densely packed, making this aspect of hyperbolic geometry very apparent. The Crossroads makes it much easier to find other lands and steal their treasures, but enemies and other phenomenon might leave their native environment to harass you in the Crossroads. The interaction between these hazards can lead to tricky tactical situations.
 
