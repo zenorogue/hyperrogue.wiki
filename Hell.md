@@ -24,6 +24,6 @@ Lesser Demons cannot drown and will instead become [Demon Sharks](Cocytus#Demon-
 
 The Greater Demon is the other enemy native to **Hell**.  Like the Lesser Demon it can only move every other turn.  However unlike the Lesser Demon it cannot be attacked (either to kill or stun). When the number of Lesser Demons killed increases to a multiple of 10 all visible Greater Demons will become Lesser Demons which can then be kill regularly.
 
-There are ways to kill a Greater Demon directly ([Orb of Flash](Orb-of-Flash), [Orb of Storms](Orb-of-Storms), [Orb of Freedom](Orb-of-Freedom), and [Orb of Slaying](Orb-of-Slaying) can all kill Greater Demon) but doing so will count as killing a Lesser Demon.  Like Lesser Demons Greater Demons cannot be killed by drowning and instead become Demon Sharks.
+There are ways to kill a Greater Demon directly ([Orb of Flash](Orbs#Flash), [Orb of Storms](Orbs#Storms), [Orb of Freedom](Orbs#Freedom), and [Orb of Slaying](Orbs#Slaying) can all kill Greater Demon) but doing so will count as killing a Lesser Demon.  Like Lesser Demons Greater Demons cannot be killed by drowning and instead become Demon Sharks.
 
 Killing a Lesser Demon that was previously a Greater Demon unlocks the steam achievement "Demon Slayer".
