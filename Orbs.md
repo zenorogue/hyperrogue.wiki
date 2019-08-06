@@ -1,12 +1,15 @@
-When you get 10 treasure in a [land](https://github.com/zenorogue/hyperrogue/wiki/land), you unlock its native orb in that land and also in [crossroads](https://github.com/zenorogue/hyperrogue/wiki/Crossroads) type lands. When you get 25 treasure in a land, you unlock it's native orb globally. The higher your treasure count in a land, the more common its orb is.
+When you get 10 treasure in a [land](https://github.com/zenorogue/hyperrogue/wiki/land), you unlock its native orb in that land and also in [crossroads](https://github.com/zenorogue/hyperrogue/wiki/Crossroads) type lands. When you get 25 treasure in a land, you unlock it's native orb globally, as well as reaching the maximum spawn rate in the crossroads. The higher your treasure count in a land, the more common its orb is.
 
-(more information about orb rates needs to be added.)
+The spawn rate numbers stated in the description of the orb will look something like this: 75%/800
+This means that every 800th tile generated, an orb of that type will have a 75% chance to spawn there. There is some oddity to this, so even if an orb has a 100%/800 spawn rate, you won't necessarily see them as often as you generate 800 tiles. More treasure increases the percent, but does not affect the tile count.
+
+If you collect 50 of a treasure, its description will reach 100%/(orbs tile count). If you get over 50 treasures, then that percentage will increase over 100%, but this may or may not be just a graphical issue. **citation needed**
 
 ## Flash
 
 <img src="https://media.giphy.com/media/RMjyXjH6Vy2C8oLhVN/giphy.gif" width=200px align="right"/>
 
-Flash is native to the [icy land](https://github.com/zenorogue/hyperrogue/wiki/Icy-land). It starts with a 77 turn duration, with an additional 77 turns for each Orb of flash picked up while it is active, and is capped at a 777 turn duration.
+The Orb of Flash is native to the [icy land](https://github.com/zenorogue/hyperrogue/wiki/Icy-land). It starts with a 77 turn duration, with an additional 77 turns for each Orb of flash picked up while it is active, and is capped at a 777 turn duration.
 
 When you have charges of flash, if you make an illegal move or attack an enemy, it will activate. Every tile within two tiles of you will be affected. Monsters of any type will be killed (only the parts of multi-tile monsters that are affected will be damaged). Walls in the affected area will be removed.
 
