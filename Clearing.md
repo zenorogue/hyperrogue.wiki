@@ -2,7 +2,7 @@
 
 > A clearing in the Overgrown Woods. Obviously this gives the Mutant Ivies an infinite space to grow ...
 
-The **Clearing** is a [subland](Lands) of the [Overgrown Woods](Overgrown-Woods). It is unlocked by collecting 5 [mutant saplings](Overgrown-Woods). The treasure is the **mutant fruit** (`%` in ASCII), and the native orb is the [orb of freedom](Orb-of-freedom).
+The **Clearing** is a [subland](Lands) of the [Overgrown Woods](Overgrown-Woods). It is unlocked by collecting 5 [mutant saplings](Overgrown-Woods). The treasure is the **mutant fruit** (`%` in ASCII), and the native orb is the [orb of freedom](Orbs#Freedom).
 
 The land is shaped like a [horodisk](Shapes#horocycles), and the boundary between it and the Overgrown Forest consists of [trees](Trees). All cells in the clearing are identical floor cells. Mutant fruit disappear when not adjacent to a mutant ivy segment.
 
@@ -25,7 +25,7 @@ Since the Clearing is not technically in the Overgrown Woods, both Ivies and the
 
 ### Unlocks and Achievements
 
-Each mutant fruit gives you one point. Collecting 10 mutant fruit unlocks the [orb of freedom](Orb-of-freedom) in the clearing and crossroads, and collecting 25 mutant fruits unlocks it globally. Killing segments of the mutant ivy do not count towards your kills.
+Each mutant fruit gives you one point. Collecting 10 mutant fruit unlocks the [orb of freedom](Orbs#Freedom) in the clearing and crossroads, and collecting 25 mutant fruits unlocks it globally. Killing segments of the mutant ivy do not count towards your kills.
 
 ### Strategy and Tactics
 
