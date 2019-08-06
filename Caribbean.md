@@ -1,4 +1,4 @@
-The **caribbean** is an aquatic [region](Lands) accessible only from coastal regions and other aquatic regions. It is unlocked by collecting 30 [treasures](Treasure). The treasure is **pirate treasure**, and the native orb is the [orb of time](Orb-of-time).
+The **caribbean** is an aquatic [region](Lands) accessible only from coastal regions and other aquatic regions. It is unlocked by collecting 30 [treasures](Treasure). The treasure is **pirate treasure**, and the native orb is the [orb of time](Orbs#time).
 
 <a href="http://www.roguetemple.com/z/hyper/Caribbean-sea.png"><img src = "http://www.roguetemple.com/z/hyper/Caribbean-sea.png" width=400px align="right"/></a>
 
@@ -12,7 +12,7 @@ The land has water in a pattern similar to the [crossroads](Crossroads), with is
 
 ### Unlocks and Achievements
 
-Each pirate treasure gives you one point. Collecting 10 pirate treasure unlocks the [orb of time](Orb-of-time) in the caribbean and [crossroads](Crossroads), and collecting 25 pirate treasure unlocks it globally.
+Each pirate treasure gives you one point. Collecting 10 pirate treasure unlocks the [orb of time](Orbs#time) in the caribbean and [crossroads](Crossroads), and collecting 25 pirate treasure unlocks it globally.
 
 ### Strategy and Tactics
 
