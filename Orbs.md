@@ -5,6 +5,11 @@ This means that every 800th tile generated, an orb of that type will have a 75% 
 
 If you collect 50 of a treasure, its description will reach 100%/(orbs tile count). If you get over 50 treasures, then that percentage will increase over 100%, but this may or may not be just a graphical issue. **citation needed**
 
+# Table of Contents
+
+- [Flash](Orbs#Flash)
+- [Vaulting](Orbs#Vaulting)
+
 ## Flash
 
 <img src="https://media.giphy.com/media/RMjyXjH6Vy2C8oLhVN/giphy.gif" width=200px align="right"/>
