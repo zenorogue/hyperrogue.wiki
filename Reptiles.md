@@ -1,6 +1,6 @@
 <a href="https://imgur.com/jki0Fp8"><img src = "https://i.imgur.com/jki0Fp8.png" width=300px align="left"/></a>
 
-**Reptiles** is an intermediate land unlocked by collecting at least 30 treasures and at least 10 [Elixir's of Life](https://github.com/zenorogue/hyperrogue/wiki/Alchemists-Lab).  It's treasure is the **dodecahedron** (Represented by `]` in ASCII mode) and it's native orb is the [Orb of Vaulting](https://github.com/zenorogue/hyperrogue/wiki/Orb-of-Vaulting).  The only enemy naturally appearing in Reptiles is [Reptile](https://github.com/zenorogue/hyperrogue/wiki/Reptiles#Reptile).
+**Reptiles** is an intermediate land unlocked by collecting at least 30 treasures and at least 10 [Elixir's of Life](https://github.com/zenorogue/hyperrogue/wiki/Alchemists-Lab).  It's treasure is the **dodecahedron** (Represented by `]` in ASCII mode) and it's native orb is the [Orb of Vaulting](https://github.com/zenorogue/hyperrogue/wiki/Orbs#vaulting).  The only enemy naturally appearing in Reptiles is [Reptile](https://github.com/zenorogue/hyperrogue/wiki/Reptiles#Reptile).
 
 ## Reptile
 
@@ -13,11 +13,11 @@ The Reptile is the native enemy of Reptiles.  The Reptile is special in that whe
 
 Reptiles, like [Skeletons](https://github.com/zenorogue/hyperrogue/wiki/Skeleton), cannot be killed with a direct attack.  Instead attacking a Reptile will stun it for six turns and knock it back a tile (if the appropriate tile is not occupied by a wall, boat or enemy).  Although Reptiles cannot be knocked backwards into a boat they will walk onto a boat if it is in their path.
 
-The [Orb of Thorns](https://github.com/zenorogue/hyperrogue/wiki/Orb-of-Thorns) will stun Reptiles but will not knock them back.
+The [Orb of Thorns](https://github.com/zenorogue/hyperrogue/wiki/Orbs#Thorns) will stun Reptiles but will not knock them back.
 
 Since Reptiles can only be stunned by an attack and cannot be killed with chasms or water Reptiles can be pretty hard to kill. There are, however, a couple of ways to kill a reptile:
 
-- Reptiles can be killed with orbs. [Orb of Flash](https://github.com/zenorogue/hyperrogue/wiki/Orb-of-Flash), [Orb of Storms](https://github.com/zenorogue/hyperrogue/wiki/Orb-of-Storms), and [Orb of Mind](https://github.com/zenorogue/hyperrogue/wiki/Orb-of-Storms) will all kill reptiles.
+- Reptiles can be killed with orbs. [Orb of Flash](https://github.com/zenorogue/hyperrogue/wiki/Orbs#Flash), [Orb of Storms](https://github.com/zenorogue/hyperrogue/wiki/Orbs#Storms), and [Orb of Mind](https://github.com/zenorogue/hyperrogue/wiki/Orbs#Mind) will all kill reptiles.
 
 - Reptiles will die if pushed into a [Fire](https://github.com/zenorogue/hyperrogue/wiki/Fire).
 
@@ -35,11 +35,11 @@ However you can also:
 
 * Replace the chasms with slime by killing a [Slime Beast](https://github.com/zenorogue/hyperrogue/wiki/Alchemists-Lab)
 
-* Replace the chasms using the [Orb of Matter](https://github.com/zenorogue/hyperrogue/wiki/Orb-of-Matter)
+* Replace the chasms using the [Orb of Matter](https://github.com/zenorogue/hyperrogue/wiki/Orbs#Matter)
 
-* Use an [Orb of Teleport](https://github.com/zenorogue/hyperrogue/wiki/Orb-of-Teleport) to teleport to the location.
+* Use an [Orb of Teleport](https://github.com/zenorogue/hyperrogue/wiki/Orbs#Teleport) to teleport to the location.
 
-* Use an [Orb of Space](https://github.com/zenorogue/hyperrogue/wiki/Orb-of-Space) to bring the dodecahedron to your location.
+* Use an [Orb of Space](https://github.com/zenorogue/hyperrogue/wiki/Orbs#Space) to bring the dodecahedron to your location.
 
 ## Tile Colors
 
