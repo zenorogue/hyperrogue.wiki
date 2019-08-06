@@ -2,7 +2,7 @@
 
 > *The Happy Hunting Ground is the place where hunting is easy; the spirits of the hunters go here after their death, if their life was deemed worthy.  You did not qualify though, so you will never be able to find your way to the places where the hunter spirits and game are.. and their hunting dogs will hunt you instead!*
 
-The **Hunting Ground** is a starter land, unlocked at the start of the game.  It's treasure is **Turquoise** (`*` in ASCII), its orb is the [Orb of Ferocity](https://github.com/zenorogue/hyperrogue/wiki/Orb-of-Ferocity) and it is home to [Hunting Dogs](https://github.com/zenorogue/hyperrogue/wiki/Hunting-Ground#hunting-dogs).
+The **Hunting Ground** is a starter land, unlocked at the start of the game.  It's treasure is **Turquoise** (`*` in ASCII), its orb is the [Orb of Ferocity](Orbs#Ferocity) and it is home to [Hunting Dogs](https://github.com/zenorogue/hyperrogue/wiki/Hunting-Ground#hunting-dogs).
 
 ## Hunting Dogs
 
@@ -12,7 +12,7 @@ The **Hunting Ground** is a starter land, unlocked at the start of the game.  It
 
 Hunting dogs are the native enemy of the **Hunting Ground**.  Before the player collects their 10th turquoise hunting dogs will spawn in pairs of two one tile away from a turquoise.  These dogs will be in the guarding state, as indicated by their orange eyes, and will not pursue the player, but will attack the player if they move adjacent.  However once the player picks up a turquoise any guarding dogs within 2 tiles of the picked up treasure will begin chasing the player.  It's eyes will become red to indicate that it is in pursuit.
 
-Hunting dogs will also spawn whenever the player picks up a treasure or orb within the **Hunting Ground**, other than the first turquoise.  These dogs will spawn evenly spaced 7 tiles away from the player.  Once the player has collects their 10 turquoise all guarding dogs will become regrouping dogs and guarding dogs will no longer spawn.  Turquoises, as well as the newly appearing Orbs of Ferocity, will be left unguarded.
+Hunting dogs will also spawn whenever the player picks up a treasure or [orb](https://github.com/zenorogue/hyperrogue/wiki/Orbs) within the **Hunting Ground**, other than the first turquoise.  These dogs will spawn evenly spaced 7 tiles away from the player.  Once the player has collects their 10 turquoise all guarding dogs will become regrouping dogs and guarding dogs will no longer spawn.  Turquoises, as well as the newly appearing [Orbs of Ferocity](Orbs#Ferocity), will be left unguarded.
 
 How many dogs will spawn when picking up a turquoise is based on how many turquoise the player already possesses.  Until you collect your 17th turquoise the number of dogs that spawn will be equal to the number of turquoise you had before you picked up the most recent (for example the first turquoise spawns no dogs; the second spawns 1 etc.). For you 17th, 18th and 19th turquoise 15 dogs will spawn.  From the 20th to the 29th turquoise each will spawn one dog less than the last (for example the 20th spawns 14; the 21st spawns 13 etc.).  From the 29th turquoise onward 6 dogs will spawn every time a turquoise is picked up.
 
@@ -26,7 +26,7 @@ The Hunting Grounds is a rather dynamic land.  Where other many other lands just
 
 ### General strategy
 
-- Do not pick up orbs.  Orbs will summon a lot of hunting dogs and unless you have a trick to get out they will kill you.
+- Do not pick up [orbs](https://github.com/zenorogue/hyperrogue/wiki/Orbs).  [Orbs](https://github.com/zenorogue/hyperrogue/wiki/Orbs) will summon a lot of hunting dogs and unless you have a trick to get out they will kill you.
 
 ### Early Game 1-10 turquoise
 
