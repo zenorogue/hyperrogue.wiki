@@ -8,6 +8,7 @@ If you collect 50 of a treasure, its description will reach 100%/(orbs tile coun
 # Table of Contents
 
 - [Flash](Orbs#Flash)
+- [Safety](Orbs#Safety)
 - [Thorns](Orbs#Thorns)
 - [Vaulting](Orbs#Vaulting)
 
@@ -21,11 +22,19 @@ When you have charges of flash, if you make an illegal move or attack an enemy, 
 
 The Orb of Flash is a "one shot orb" meaning that it will be completely depleted on use unless the player has an [Orb of Energy](Energy).
 
+## Safety
+
+<img src="https://media.giphy.com/media/lp1BLIBYolEEmfNoAw/giphy.gif" width=200px align="right"/>
+
+The Orb of Safety is an orb native to the [Land of Eternal Motion](https://github.com/zenorogue/hyperrogue/wiki/Land-Of-Eternal-Motion). It starts with a 7 turn duration and is capped at 7 turns. When picking up the orb the player will be teleported to a safe location in the same land and the game's internal memory of where the player has visited is wiped to be reused. While the orb is active the player can save and exit the game by hitting `v`-`q` or opening the menu and clicking save.
+
+Since the Orb of Safety clears the memory of where the player has visited it will be impossible to return anywhere once the player has picked up one.
+
 ## Thorns
 
 <img src="https://media.giphy.com/media/j0kUnFzafuCWKEoH7l/giphy.gif" width=200px align="right"/>
 
-The Orb of Thorns is an orb native to the [Dry Forest](https://github.com/zenorogue/hyperrogue/wiki/Dry-Forest).  Every Orb of Thorns gives a 77 turn duration, including ones picked up while another is active, except when the 150 turn cap would be exceeded.  While the orb of thorns is active the player can attack enemies by moving from one adjacent tile to another.  This attack method is the same way used to kill [Hedgehog Warriors](https://github.com/zenorogue/hyperrogue/wiki/Hedgehog-Warrior).  Since this counts as an attack, it kills enemies your attacks would kill and stuns enemies your attacks would stun.  Enemies that cannot be attacked directly will not be effected, however you can still make the move so long as it would not kill you.  Enemies that would be knocked back by an attack will not be knocked back by the Orb of Thorns.
+The Orb of Thorns is an orb native to the [Dry Forest](https://github.com/zenorogue/hyperrogue/wiki/Dry-Forest).  Every Orb of Thorns has a 77 turn duration, including ones picked up while another is active, except when the 150 turn cap would be exceeded.  While the orb of thorns is active the player can attack enemies by moving from one adjacent tile to another.  This attack method is the same way normally used to kill [Hedgehog Warriors](https://github.com/zenorogue/hyperrogue/wiki/Hedgehog-Warrior) as a result the Orb of Thorns allows you to attack Hedgehog Warriors directly.  Since this counts as an attack, it kills enemies your attacks would kill and stuns enemies your attacks would stun.  Enemies that cannot be attacked directly will not be effected, however you can still make the move so long as it would not kill you.  Enemies that would be knocked back by an attack will not be knocked back by the Orb of Thorns.
 
 While active the player model is shown holding a green saw similar to the one held by hedgehog warriors.
 
