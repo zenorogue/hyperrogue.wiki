@@ -10,6 +10,8 @@ Each onyx counts as one point. Collecting 10 onyxes unlocks the orb of the frog 
 
 Do not run like in the [Land of Eternal Motion](https://github.com/zenorogue/hyperrogue/wiki/Land-of-Eternal-Motion). This will spawn a large amount of dogs and will overwhelm you very quickly.
 #### Hallway Strategy
+<img src="https://i.imgur.com/LB01HVO.png" width=300px align="right"/>
+
 Create "hallways" using chasms.  These hallways will funnel the dogs into a single file line so they can be killed more easily.
 
 The biggest difficulty with this strategy is that striped dogs can spawn on either side of your hallway surrounding you.  This can be mitigated a couple of ways:
@@ -19,6 +21,8 @@ The biggest difficulty with this strategy is that striped dogs can spawn on eith
 - **Spend more time at intersections**.  Your hallway will have hexagonal intersections where it splits into two hallways.  These intersections, assuming you have dropped all adjacent trapdoors, require three dogs to surround you as opposed to the two dogs required in most of the hallway.  As a result if you are blocked on two sides by dogs you can step into the unblocked corridor and funnel the dogs into a line.  The strategy then becomes to wait for your hallways to form on (or very near) these intersections and then to sprint to the next one when the coast is clear.
 
 #### Golem Strategy
+
+<img src="https://i.imgur.com/ZgcVG19.png" width=300px align="right"/>
 
 The golem strategy is an improvement on the hallway strategy.  However it is hard to overstate how much better the golem strategy is.  Since the main problem with the hallway strategy is that striped dogs can sneak up behind the player trapping them with one on each side.
 
