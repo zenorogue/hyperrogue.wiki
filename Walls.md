@@ -7,12 +7,18 @@ Chasms are walls that appear in a lot of lands. They block movement, but you can
 Ice walls are basic walls that block movement, but melt into empty space if their temperature rises above zero. Appears in [Icy Land](https://github.com/zenorogue/hyperrogue/wiki/Icy-Land) and [Blizzard](
 https://github.com/zenorogue/hyperrogue/wiki/Blizzard)
 
+### Slime
+Slime is a passable wall unique to the [Alchemist Lab](https://github.com/zenorogue/hyperrogue/wiki/Alchemist-Lab) that comes in two colors, red and blue. You cannot move from red slime to blue slime or vice versa, and niether can non-flying monsters.
 ### Pressure Plate
 <img src="https://i.imgur.com/3hFwDV1.png" width=400px align="right"/>
 
 Pressure plates are a non-blocking wall type. There are two types of pressure plates, opening plates and closing plates. When stepped on opening plates are green and will open doors that have any tile up to three tiles away from the plate, while closing plates will close the doors in the same fashion.
 
-They appear in the [palace](https://github.com/zenorogue/hyperrogue/wiki/Palace) and the [dungeon](https://github.com/zenorogue/hyperrogue/wiki/Dungeon).
+They appear in the [Palace](https://github.com/zenorogue/hyperrogue/wiki/Palace) and the [Dungeon](https://github.com/zenorogue/hyperrogue/wiki/Dungeon).
 
 ### Trapdoor
 Trapdoors are non-blocking walls that turn into [chasms](https://github.com/zenorogue/hyperrogue/wiki/Walls#chasm) when stepped on. Appears in [Land of Eternal Motion](https://github.com/zenorogue/hyperrogue/wiki/Land-of-Eternal-Motion), [Zebra](https://github.com/zenorogue/hyperrogue/wiki/Zebra), [Palace](https://github.com/zenorogue/hyperrogue/wiki/Palace), and [Irradiated Field](https://github.com/zenorogue/hyperrogue/wiki/Irradiated-Field)
+### Living Wall and Living Floor
+Living walls and Living floor are special walls that appear in the [Living Cave](https://github.com/zenorogue/hyperrogue/wiki/Living-Cave) and the [Emerald Mine](https://github.com/zenorogue/hyperrogue/wiki/Emerald-Mine). Living wall is impassible and living floor is passable. Living wall turns into living floor if there are more floor tiles than wall tiles, and living floor turns into wall if there are more wall tiles than floor tiles.
+### Tree
+Trees come in three types: small, big, and indestructable. Small trees get cut down in one hit, bug trees get cut down in two hits, and indestructable trees cannot be cut down. Trees appear in [Warped Coast](https://github.com/zenorogue/hyperrogue/wiki/Warped-Coast), [Carribean](https://github.com/zenorogue/hyperrogue/wiki/Carribean), [Dry Forest](https://github.com/zenorogue/hyperrogue/wiki/Dry-Forest), [Overgrown Woods](https://github.com/zenorogue/hyperrogue/wiki/Overgrown-Woods), [Galapagos](https://github.com/zenorogue/hyperrogue/wiki/Galapagos), and [Irradiated Field](https://github.com/zenorogue/hyperrogue/wiki/Irradiated-Field)
