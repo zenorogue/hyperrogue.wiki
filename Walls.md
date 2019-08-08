@@ -8,7 +8,18 @@ Ice walls are basic walls that block movement, but melt into empty space if thei
 https://github.com/zenorogue/hyperrogue/wiki/Blizzard)
 
 ### Slime
-Slime is a passable wall unique to the [Alchemist Lab](https://github.com/zenorogue/hyperrogue/wiki/Alchemist-Lab) that comes in two colors, red and blue. You cannot move from red slime to blue slime or vice versa, and niether can non-flying monsters.
+
+#### Red and Blue
+The Red and Blue Slimes are a non-blocking wall type unique to the [Alchemist Lab](https://github.com/zenorogue/hyperrogue/wiki/Alchemist-Lab).
+
+The player and non-flying monsters cannot move from red slime to blue slime or vice versa, unless the start or destination tile has an item.  If the player moves into an item on a slime tile the slime on the destination will be replaced with the wall the player moved from.  This will usually be another slime however since [Elixir of Life](https://github.com/zenorogue/hyperrogue/wiki/Alchemist-Lab) can spawn on the edges of the Alchemist Lab it will occasionally be another wall.
+
+When a red or blue slime is destroyed by an orb such as the [Orb of Flash](https://github.com/zenorogue/hyperrogue/wiki/Orbs#Flash), the [Orb of Storms](https://github.com/zenorogue/hyperrogue/wiki/Orbs#Storms) or the [Orb of Freedom](https://github.com/zenorogue/hyperrogue/wiki/Orbs#Freedom).  It will become the same wall the player is standing on if that wall is Red or Blue Slime and will flip color between red and blue otherwise.
+
+#### Green and Yellow
+
+The Green and Yellow slimes are a non-blocking wall type that does not occur through normal play.  Both render and behave identical to no wall.
+
 ### Pressure Plate
 <img src="https://i.imgur.com/3hFwDV1.png" width=400px align="right"/>
 
