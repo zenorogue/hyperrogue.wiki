@@ -1,3 +1,5 @@
+<img src="https://i.imgur.com/ehoJ8Bj.png" width=400px align="left"/>
+
 The **Dry Forest**, is a land unlocked at 60 treasures. The treasure is the **fern flower**, and the primary orb is the [Orb of Thorns](https://github.com/zenorogue/hyperrogue/wiki/Orbs#thorns). The secondary orb is the [Orb of Winter](https://github.com/zenorogue/hyperrogue/wiki/Orbs#winter) The Dry forest can easily catch on [fire](https://github.com/zenorogue/hyperrogue/wiki/Walls#fire), causing large forest fires.
 ## Features
 The Dry Forest contains many small and big [trees](https://github.com/zenorogue/hyperrogue/wiki/Walls#tree), which can be cut down. 
