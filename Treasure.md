@@ -49,7 +49,7 @@ For the purpose of this list, treasures are divided into the following categorie
 - Powerstone (spawns in crystal cabinets, drains Aether orb powers)
 
 ### Special Generation
-- Dodecahedron (see [Reptiles](Reptiles))
+- Dodecahedron (see [Reptiles](Reptiles#Mechanics))
 - Pirate Treasure (only appears very far inland, pointed to by compasses)
 - Royal Jelly (spawns in the middle of hive nests)
 - Ancient Jewelry (spawns in barrows)
