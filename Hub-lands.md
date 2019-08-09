@@ -39,4 +39,11 @@ The Crossroads V is the smallest land in the entirety of HyperRogue, occupying o
 
 Camelot will not generate in the Crossroads V 
 
-The Crossroads V has very strange interactions with cheats. Using the Experiment with Geometries menu with it will crash the game. Teleporting to it will teleport you to the Crossroads surrounded by Crossroads V, which are connected exclusively to whatever the starting land is if it is set to anything other than [Icy Land](Icy-land) or Crossroads IV, and will form long strips, large clusters, tiny single-tile areas, and even cause great walls to appear out of nowhere if generating in a Crossroads III, and crash the game in the crossroads II.
+The Crossroads V has very strange interactions with cheats. Using the Experiment with Geometries menu with it will crash the game. Teleporting to it will teleport you to the Crossroads surrounded by Crossroads V, which are connected exclusively to whatever the starting land is if it is set to anything other than [Icy Land](Icy-land) or Crossroads IV, will form long strips, large clusters, tiny single-tile areas, and even cause great walls to appear out of nowhere if generating in a Crossroads III, and crash the game in the crossroads II.
+
+# Ocean
+Main page: [Ocean](Ocean)
+
+The Ocean is a hub land which functions as both a [coastal region](Coastal-Region) connecting land and [aquatic regions](Aquatic-Region) and an aquatic region which connects to other aquatic and coastal regions. It is unlocked after collecting 30 treasure.
+
+The Ocean has a local treasure, amber, two local enemies, pirates and albatross, and three orbs, orbs of Air, orbs of Empathy, and orbs of Safety.
