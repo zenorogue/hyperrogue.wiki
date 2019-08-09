@@ -18,7 +18,11 @@ Sea Borders Behave exactly the same as great walls, except that they generate on
 #### Red and Blue
 The Red and Blue Slimes are a non-blocking wall type unique to the [Alchemist Lab](https://github.com/zenorogue/hyperrogue/wiki/Alchemist-Lab).
 
+<img src="https://media.giphy.com/media/ZF3vASU26NxAYsoyt9/giphy.gif" width=200px align="right"/>
+
 The player and non-flying monsters cannot move from red slime to blue slime or vice versa, unless the start or destination tile has an item.  If the player moves into an item on a slime tile the slime on the destination will be replaced with the wall the player moved from.  This will usually be another slime however since [Elixir of Life](https://github.com/zenorogue/hyperrogue/wiki/Alchemist-Lab) can spawn on the edges of the Alchemist Lab it will occasionally be another wall.
+
+Since you can move to a different slime color if your source is an item, a [Dead Orb](https://github.com/zenorogue/hyperrogue/wiki/Orbs#Dead), can be placed to switch between colors.
 
 When a red or blue slime is destroyed by an orb such as the [Orb of Flash](https://github.com/zenorogue/hyperrogue/wiki/Orbs#Flash), the [Orb of Storms](https://github.com/zenorogue/hyperrogue/wiki/Orbs#Storms) or the [Orb of Freedom](https://github.com/zenorogue/hyperrogue/wiki/Orbs#Freedom).  It will become the same wall the player is standing on if that wall is Red or Blue Slime and will flip color between red and blue otherwise.
 
