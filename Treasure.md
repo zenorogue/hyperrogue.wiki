@@ -15,7 +15,6 @@ For the purpose of this list, treasures are divided into the following categorie
 - Bomberbird Egg (will turn into Bomberbirds if left for too long)
 - Hypersian Rug
 - Onyx
-- Dodecahedron (Can not spawn on heptagons, surrounded by chasms)
 - Tasty Jelly
 - Amber
 - Coral
@@ -50,6 +49,7 @@ For the purpose of this list, treasures are divided into the following categorie
 - Powerstone (spawns in crystal cabinets, drains Aether orb powers)
 
 ### Special Generation
+- Dodecahedron (see [Reptiles](Reptiles))
 - Pirate Treasure (only appears very far inland, pointed to by compasses)
 - Royal Jelly (spawns in the middle of hive nests)
 - Ancient Jewelry (spawns in barrows)
