@@ -16,7 +16,7 @@ For the purpose of this list, treasures are divided into the following categorie
 - Hypersian Rug
 - Onyx
 - Dodecahedron (Can not spawn on heptagons, surrounded by chasms)
-- Tasty Jelly (Changes the color of the Jelly Kingdom)
+- Tasty Jelly
 - Amber
 - Coral
 - Garnet
