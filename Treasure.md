@@ -7,15 +7,15 @@ For the purpose of this list, treasures are divided into the following categorie
 - Ice Diamond
 - Gold
 - Spice
-- Turquoise (spawns hunting dogs)
-- Phoenix Feather
+- [Turquoise](https://github.com/zenorogue/hyperrogue/wiki/Hunting-Ground) (spawns hunting dogs)
+- [Phoenix Feather](https://github.com/zenorogue/hyperrogue/wiki/Land-of-Eternal-Motion)
 - Ruby
-- Elixir of Life
+- [Elixir of Life](https://github.com/zenorogue/hyperrogue/wiki/Alchemist-Lab)
 - Shard (creates Mirages or Mimics)
 - Bomberbird Egg (will turn into Bomberbirds if left for too long)
 - Hypersian Rug
-- Onyx
-- Tasty Jelly
+- [Onyx](https://github.com/zenorogue/hyperrogue/wiki/Zebra)
+- [Tasty Jelly](https://github.com/zenorogue/hyperrogue/wiki/Jelly-Kingdom)
 - Amber
 - Coral
 - Garnet
@@ -23,7 +23,7 @@ For the purpose of this list, treasures are divided into the following categorie
 - Tiger's eye
 - Pearl (spawns on boats)
 - Statue of Cthulhu
-- Grimoire (can only be collected if the horodisc level is greater than the number of Grimoire's already collected)
+- [Grimoire](https://github.com/zenorogue/hyperrogue/wiki/Temple-of-Cthulu) (can only be collected if the horodisc level is greater than the number of Grimoire's already collected)
 - Ivory Figurine
 - Apple
 - Meteorite (affected by gravity)
@@ -36,7 +36,7 @@ For the purpose of this list, treasures are divided into the following categorie
 - Black Lotus
 - Red Gem (spawns on Rock III)
 - Lava Lily
-- Mutant Fruit (destroyed if not touching an ivy branch)
+- [Mutant Fruit](https://github.com/zenorogue/hyperrogue/wiki/Clearing) (destroyed if not touching an ivy branch)
 - White Dove Feather
 - Forgotten relic (spawns inside Ice Walls)
 - Chrysoberyl
@@ -44,13 +44,13 @@ For the purpose of this list, treasures are divided into the following categorie
 - Ancient Weapon
 - Thornless Rose
 - Water, Earth, Fire, and Air Shards
-- Demon Daisy
+- [Demon Daisy](https://github.com/zenorogue/hyperrogue/wiki/Hell)
 - Ice Sapphire
 - Powerstone (spawns in crystal cabinets, drains Aether orb powers)
 
 ### Special Generation
-- Dodecahedron (see [Reptiles](Reptiles#Mechanics))
-- Pirate Treasure (only appears very far inland, pointed to by compasses)
+- [Dodecahedron](https://github.com/zenorogue/hyperrogue/wiki/Reptiles) (see [Reptiles](Reptiles#Mechanics) for generation info)
+- [Pirate Treasure](https://github.com/zenorogue/hyperrogue/wiki/Caribbean) (only appears very far inland, pointed to by compasses)
 - Royal Jelly (spawns in the middle of hive nests)
 - Ancient Jewelry (spawns in barrows)
 - Torbernite (see [Irradiated Fields](Irradiated-Fields))
