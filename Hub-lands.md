@@ -27,7 +27,7 @@ The **Crossroads III** is a variant of the Crossroads unlocked after you finish 
 
 The **Crossroads IV** is a variant of the Crossroads unlocked after you collect 200 treasure. In the Crossroads IV, Great Walls will not generate. This makes the Crossroads IV one of the most dangerous lands, as there is nothing preventing monsters from leaving their lands and entering the Crossroads IV. The Crossroads IV will unlock [Chaos Mode](Chaos-mode) after the first time it is entered.
 
-The Crossroads IV is always available in the [experiment with geometry menu](Experiment-with-Geometry) and will work with all basic tilings except for standard binary tiling (where the land is not implemented), kite-and-dart tiling (where it generates as an infinite Crossroads), and all quotient spaces except for dimensional crystal (reason not available). Thanks to its lack of Great Walls (which are not implemented in most tilings), it acts as the main hub land for most tilings, and will allow all compatible lands to generate, bypassing the standard single land limitation of the mode. In bounded geometries, it does nothing.
+The Crossroads IV is always available in the [experiment with geometry menu](Geometries) and will work with all basic tilings except for standard binary tiling (where the land is not implemented), kite-and-dart tiling (where it generates as an infinite Crossroads), and all quotient spaces except for dimensional crystal (reason not available). Thanks to its lack of Great Walls (which are not implemented in most tilings), it acts as the main hub land for most tilings, and will allow all compatible lands to generate, bypassing the standard single land limitation of the mode. In bounded geometries, it does nothing.
 
 ## Crossroads V
 
