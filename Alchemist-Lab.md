@@ -4,6 +4,10 @@
 
 The **Alchemist Lab** is a starter land unlocked from the start of the game.  In the Alchemist lab all tiles are either [red slime]() or [blue slime](), although some tiles may have an item (an [orb](https://github.com/zenorogue/hyperrogue/wiki/Orbs) or treasure).  The treasure is **Elixir of Life** (represented by `!` in ASCII), and the native orb is the [Orb of Speed](https://github.com/zenorogue/hyperrogue/wiki/Orbs#Speed).  The only native enemy is the [Slime Beast](https://github.com/zenorogue/hyperrogue/wiki/Alchemist-Lab#Slime-Beast)
 
+# Unlocks
+
+10 Elixir of life are required from the **Alchemist Lab** in order to access [Reptiles](https://github.com/zenorogue/hyperrogue/wiki/Reptiles), the [Jelly Kingdom](https://github.com/zenorogue/hyperrogue/wiki/Jelly-Kingdom), or the [Volcanic Wasteland](https://github.com/zenorogue/hyperrogue/wiki/Volcanic-Wasteland).
+
 # Slime Beast
 
 <img src="https://i.imgur.com/JXWwjd6.png" width=300px align="right"/>
