@@ -8,6 +8,7 @@ If you collect 50 of a treasure, its description will reach 100%/(orbs tile coun
 # Table of Contents
 
 - [Flash](Orbs#Flash)
+- [Frog](Orbs#Frog)
 - [Safety](Orbs#Safety)
 - [Thorns](Orbs#Thorns)
 - [Vaulting](Orbs#Vaulting)
@@ -21,6 +22,14 @@ The Orb of Flash is native to the [icy land](https://github.com/zenorogue/hyperr
 When you have charges of flash, if you make an illegal move or attack an enemy, it will activate. Every tile within two tiles of you will be affected. Monsters of any type will be killed (only the parts of multi-tile monsters that are affected will be damaged). Walls in the affected area will be removed.
 
 The Orb of Flash is a "one shot orb" meaning that it will be completely depleted on use unless the player has an [Orb of Energy](Energy).
+
+## Frog
+
+<img src="https://media.giphy.com/media/ggKgsTxCCvFL2QnWTN/giphy.gif" width=200px align="right"/>
+
+The Orb of Frog is a ranged orb native to [Zebra](https://github.com/zenorogue/hyperrogue/wiki/Zebra) which also appears as a secondary orb in [Palace](https://github.com/zenorogue/hyperrogue/wiki/Palace).  It has a 45 turn duration, with 45 additional turns for every one picked up while it is active, and is capped at a 77 turn duration.
+
+The Orb of Frog can be used to jump over any tile that is passable to flying creatures.  The in-game description mentions [chasms](https://github.com/zenorogue/hyperrogue/wiki/Walls#Chasm), [water](https://github.com/zenorogue/hyperrogue/wiki/Walls#Sea), and [fire](https://github.com/zenorogue/hyperrogue/wiki/Walls#Fire), however it can also be used on other walls passable only to flying creatures such as [sulfur](https://github.com/zenorogue/hyperrogue/wiki/Walls#Sulfur).  Using the orb expends 5 duration (plus one duration for the turn required to use it), however it can always as long as the player has some duration.
 
 ## Safety
 
