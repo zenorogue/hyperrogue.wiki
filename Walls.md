@@ -10,6 +10,17 @@ Great walls are basic walls that block movement and occur along the borders of a
 Ice walls are basic walls that block movement, but melt into empty space if their temperature rises above zero. Appears in [Icy Land](https://github.com/zenorogue/hyperrogue/wiki/Icy-Land) and [Blizzard](
 https://github.com/zenorogue/hyperrogue/wiki/Blizzard)
 
+### Living Wall and Living Floor
+Living walls and Living floor are special walls that appear in the [Living Cave](https://github.com/zenorogue/hyperrogue/wiki/Living-Cave) and the [Emerald Mine](https://github.com/zenorogue/hyperrogue/wiki/Emerald-Mine). Living wall is impassible and living floor is passable. Living wall turns into living floor if there are more floor tiles than wall tiles, and living floor turns into wall if there are more wall tiles than floor tiles.
+
+### Pressure Plate
+<img src="https://i.imgur.com/3hFwDV1.png" width=400px align="right"/>
+
+Pressure plates are a non-blocking wall type. There are two types of pressure plates, opening plates and closing plates. When stepped on opening plates are green and will open doors that have any tile up to three tiles away from the plate, while closing plates will close the doors in the same fashion.
+
+They appear in the [Palace](https://github.com/zenorogue/hyperrogue/wiki/Palace) and the [Dungeon](https://github.com/zenorogue/hyperrogue/wiki/Dungeon).
+
+
 ### Sea Border
 Sea Borders Behave exactly the same as great walls, except that they generate on the borders between aquatic lands and have alternating one or two cell wide gaps between each wall.
 
@@ -30,21 +41,11 @@ When a red or blue slime is destroyed by an orb such as the [Orb of Flash](https
 
 The Green and Yellow slimes are a non-blocking wall type that does not occur through normal play.  Both render and behave identical to no wall.
 
-### Living Wall and Living Floor
-Living walls and Living floor are special walls that appear in the [Living Cave](https://github.com/zenorogue/hyperrogue/wiki/Living-Cave) and the [Emerald Mine](https://github.com/zenorogue/hyperrogue/wiki/Emerald-Mine). Living wall is impassible and living floor is passable. Living wall turns into living floor if there are more floor tiles than wall tiles, and living floor turns into wall if there are more wall tiles than floor tiles.
-
-### Pressure Plate
-<img src="https://i.imgur.com/3hFwDV1.png" width=400px align="right"/>
-
-Pressure plates are a non-blocking wall type. There are two types of pressure plates, opening plates and closing plates. When stepped on opening plates are green and will open doors that have any tile up to three tiles away from the plate, while closing plates will close the doors in the same fashion.
-
-They appear in the [Palace](https://github.com/zenorogue/hyperrogue/wiki/Palace) and the [Dungeon](https://github.com/zenorogue/hyperrogue/wiki/Dungeon).
-
 ### Trapdoor
 Trapdoors are non-blocking walls that turn into [chasms](https://github.com/zenorogue/hyperrogue/wiki/Walls#chasm) when stepped on. Appears in [Land of Eternal Motion](https://github.com/zenorogue/hyperrogue/wiki/Land-of-Eternal-Motion), [Zebra](https://github.com/zenorogue/hyperrogue/wiki/Zebra), [Palace](https://github.com/zenorogue/hyperrogue/wiki/Palace), and [Irradiated Field](https://github.com/zenorogue/hyperrogue/wiki/Irradiated-Field)
 
 ### Tree
-Trees come in three types: small, big, and indestructable. Small trees get cut down in one hit, bug trees get cut down in two hits, and indestructable trees cannot be cut down. Trees appear in [Warped Coast](https://github.com/zenorogue/hyperrogue/wiki/Warped-Coast), [Carribean](https://github.com/zenorogue/hyperrogue/wiki/Carribean), [Dry Forest](https://github.com/zenorogue/hyperrogue/wiki/Dry-Forest), [Overgrown Woods](https://github.com/zenorogue/hyperrogue/wiki/Overgrown-Woods), [Galapagos](https://github.com/zenorogue/hyperrogue/wiki/Galapagos), [Haunted Woods](Haunted-Woods) and [Irradiated Field](https://github.com/zenorogue/hyperrogue/wiki/Irradiated-Field)
+Trees come in three types: small, big, and indestructable. Small trees get cut down in one hit, big trees get cut down in two hits, and indestructable trees cannot be cut down. Trees appear in [Warped Coast](https://github.com/zenorogue/hyperrogue/wiki/Warped-Coast), [Carribean](https://github.com/zenorogue/hyperrogue/wiki/Carribean), [Dry Forest](https://github.com/zenorogue/hyperrogue/wiki/Dry-Forest), [Overgrown Woods](https://github.com/zenorogue/hyperrogue/wiki/Overgrown-Woods), [Galapagos](https://github.com/zenorogue/hyperrogue/wiki/Galapagos), [Haunted Woods](Haunted-Woods) and [Irradiated Field](https://github.com/zenorogue/hyperrogue/wiki/Irradiated-Field)
 
 ### Warp Gate
 Warp gates are impassable walls that occur along openings in Great Walls and Sea Borders in the [Warped Coast and Warped Sea](Warped-Coast) respectively. They prevent the player character from moving between the hexagonal entry cell to an adjacent triangular cell, as that would be diagonal movement.
