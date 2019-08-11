@@ -11,7 +11,7 @@ The ASCII character in [square brackets] is the treasure's icon
 - Spice [;]
 - [Turquoise](https://github.com/zenorogue/hyperrogue/wiki/Hunting-Ground) [*] (spawns hunting dogs)
 - [Phoenix Feather](https://github.com/zenorogue/hyperrogue/wiki/Land-of-Eternal-Motion) [*]
-- Ruby [*]
+- Ruby [*] (tends to spawn under ivies, but can spawn anywhere)
 - [Elixir of Life](https://github.com/zenorogue/hyperrogue/wiki/Alchemist-Lab) [!]
 - Shard (creates Mirages or Mimics) [%]
 - Bomberbird Egg (will turn into Bomberbirds if left for too long) [!]
