@@ -2,7 +2,7 @@
 
 > A land filled with demons and sulfur.  Abandon all hope ye who enter here!
 
-Hell is a land unlocked by collecting 10 treasures in 9 different lands.  It's treasure is the **demon daisy** and it is home to the [Lesser Demon](Hell#Lesser-Demon) and the [Greater Demon](Hell#Greater-Demon).  It's orb is the [Orb of Yendor](Orb-of-Yendor).
+Hell is a land unlocked by collecting 10 treasures in 9 different lands.  Its treasure is the **demon daisy** and it is home to the [Lesser Demon](Hell#Lesser-Demon) and the [Greater Demon](Hell#Greater-Demon).  Its orb is the [Orb of Yendor](Orb-of-Yendor).
 
 ## Enemies
 
