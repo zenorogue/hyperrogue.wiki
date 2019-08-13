@@ -29,7 +29,7 @@ The Orb of Flash is a "one shot orb" meaning that it will be completely depleted
 
 The Orb of Frog is a ranged orb native to [Zebra](https://github.com/zenorogue/hyperrogue/wiki/Zebra) which also appears as a secondary orb in [Palace](https://github.com/zenorogue/hyperrogue/wiki/Palace).  It has a 45 turn duration, with 45 additional turns for every one picked up while it is active, and is capped at a 77 turn duration.
 
-The Orb of Frog can be used to jump over any tile that is passable to flying creatures.  The in-game description mentions [chasms](https://github.com/zenorogue/hyperrogue/wiki/Walls#Chasm), [water](https://github.com/zenorogue/hyperrogue/wiki/Walls#Sea), and [fire](https://github.com/zenorogue/hyperrogue/wiki/Walls#Fire), however it can also be used on other walls passable only to flying creatures such as [sulfur](https://github.com/zenorogue/hyperrogue/wiki/Walls#Sulfur).  Using the orb expends 5 duration (plus one duration for the turn required to use it), however it can always as long as the player has some duration.
+The Orb of Frog can be used to jump over any tile that is passable to flying creatures.  The in-game description mentions [chasms](https://github.com/zenorogue/hyperrogue/wiki/Walls#Chasm), [water](https://github.com/zenorogue/hyperrogue/wiki/Walls#Sea), and [fire](https://github.com/zenorogue/hyperrogue/wiki/Walls#Fire), however it can also be used on other walls passable only to flying creatures such as [sulfur](https://github.com/zenorogue/hyperrogue/wiki/Walls#Sulfur).  Using the orb expends 5 duration (plus one duration for the turn required to use it), however it can always be used as long as the player has some duration.
 
 ## Safety
 
@@ -39,11 +39,13 @@ The Orb of Safety is an orb native to the [Land of Eternal Motion](https://githu
 
 Since the Orb of Safety clears the memory of where the player has visited it will be impossible to return anywhere once the player has picked up one.
 
+If picked up from a [gravity land](https://github.com/zenorogue/hyperrogue/wiki/Ivory_Tower), it will place you in a crossroads with every land near you being the land you were in.
+
 ## Thorns
 
 <img src="https://media.giphy.com/media/j0kUnFzafuCWKEoH7l/giphy.gif" width=200px align="right"/>
 
-The Orb of Thorns is an orb native to the [Dry Forest](https://github.com/zenorogue/hyperrogue/wiki/Dry-Forest).  Every Orb of Thorns has a 77 turn duration, including ones picked up while another is active, except when the 150 turn cap would be exceeded.  While the orb of thorns is active the player can attack enemies by moving from one adjacent tile to another.  This attack method is the same way normally used to kill [Hedgehog Warriors](https://github.com/zenorogue/hyperrogue/wiki/Hedgehog-Warrior) as a result the Orb of Thorns allows you to attack Hedgehog Warriors directly.  Since this counts as an attack, it kills enemies your attacks would kill and stuns enemies your attacks would stun.  Enemies that cannot be attacked directly will not be effected, however you can still make the move so long as it would not kill you.  Enemies that would be knocked back by an attack will not be knocked back by the Orb of Thorns.
+The Orb of Thorns is an orb native to the [Dry Forest](https://github.com/zenorogue/hyperrogue/wiki/Dry-Forest).  Every Orb of Thorns has a 77 turn duration, including ones picked up while another is active, except when the 150 turn cap would be exceeded.  While the orb of thorns is active the player can attack enemies by moving from one adjacent tile to another.  This attack method is the same way normally used to kill [Hedgehog Warriors](https://github.com/zenorogue/hyperrogue/wiki/Hedgehog-Warrior), and conversely the Orb of Thorns allows you to attack Hedgehog Warriors directly.  Since this counts as an attack, it kills enemies your attacks would kill and stuns enemies your attacks would stun.  Enemies that cannot be attacked directly will not be effected, however you can still make the move so long as it would not kill you.  Enemies that would be knocked back by an attack will not be knocked back by the Orb of Thorns.
 
 While active the player model is shown holding a green saw similar to the hedgehog blades held by hedgehog warriors.
 
