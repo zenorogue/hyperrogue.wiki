@@ -21,19 +21,20 @@ Since Reptiles can only be stunned by an attack and cannot be killed with chasms
 
 - Reptiles will die if pushed into a [Fire](https://github.com/zenorogue/hyperrogue/wiki/Walls#Fire), [Eternal Fire](https://github.com/zenorogue/hyperrogue/wiki/Minefield) or [Lava](https://github.com/zenorogue/hyperrogue/wiki/Volcanic-Wasteland).
 
-- A sleeping reptile can be killed if its tile is turned into slime while something else is standing on it.
+- If a reptile floor or a reptile bridge tries to wake up while the tile is occupied by another enemy the player gains a reptile kill.  Since enemies reset the timer on reptile floors and bridges this can be done by killing a [Slime Beast](https://github.com/zenorogue/hyperrogue/wiki/Alchemist-Lab#Slime-Beast) which will wake up reptiles when it replaces reptile floors or bridges with [slime](https://github.com/zenorogue/hyperrogue/wiki/Walls#Slime).
 
-## Mechanics
+**Reptiles** naturally contains 3 different [walls](https://github.com/zenorogue/hyperrogue/wiki/Walls)
 
-**Reptiles** is made up of two different walk-able floor tiles and interspersed with chasms.  Two floor tiles are the **Reptile Floor** and another unnamed tile with no special properties.  The two tiles are visually distinct with the reptile floor having two black dots that resemble eyes.  The Reptile floor is also notably thinner when viewed in Escher/3D or Plain/3D.
+ - [Reptile Floor](https://github.com/zenorogue/hyperrogue/wiki/Walls#Reptile-Floor), A non blocking wall that will awaken to become a Reptile after a certain number of turns.
 
-After a set number of turns a Reptile Floor will become a chasm, spawning a new Reptile. You can tell how many turns are left until this happens by hovering over the tile.  Tiles with less than 5 turns left will begin to flash red and a tile that will become a reptile on the next turn will flash yellow.
+ - [Chasm](https://github.com/zenorogue/hyperrogue/wiki/Walls#chasm), A wall impassible to non-flying creatures and the player.
 
-The number of turns left will increase to 255 if the player, an ally, or an enemy steps on the Reptile Floor.
+ - No wall
 
-Dodecahedra spawn on the slate grey mundane tiles (slate grey tiles are always mundane in Reptiles) surrounded by 6 chasms.  The easiest way to reach them is to  fill the chasms with Reptile Floor by pushing or luring Reptiles.
+No wall appears similar to reptile floors in **Reptiles**, the two are visually distinct with the reptile floor having two black dots that resemble eyes.  The Reptile floor is also notably thinner when viewed in Escher/3D or Plain/3D.
+
+Dodecahedra spawn on the slate grey no wall tiles (slate grey tiles are always no wall in Reptiles) surrounded by 6 chasms.  The easiest way to reach them is to fill the chasms with Reptile Floor by pushing or luring Reptiles.
 However you can also:
-
 
 * Replace the chasms with slime by killing a [Slime Beast](https://github.com/zenorogue/hyperrogue/wiki/Alchemists-Lab) (take care as sliming reptile floor will cause the reptile to awaken though it will be stunned for two turns)
 
