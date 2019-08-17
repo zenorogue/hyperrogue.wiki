@@ -16,13 +16,28 @@ Living walls and Living floor are special walls that appear in the [Living Cave]
 ### Pressure Plate
 <img src="https://i.imgur.com/3hFwDV1.png" width=400px align="right"/>
 
-Pressure plates are a non-blocking wall type. There are two types of pressure plates, opening plates and closing plates. When stepped on opening plates are green and will open doors that have any tile up to three tiles away from the plate, while closing plates will close the doors in the same fashion.
+Pressure plates are a non-blocking wall type. There are two types of pressure plates, opening plates and closing plates. Opening plates have a green outline and closing plates have a red outline.  When stepped on by a player or non-flying enemy opening plates will open doors that have any tile up to three tiles away from the plate, while closing plates will close the doors in the same fashion.
 
 They appear in the [Palace](https://github.com/zenorogue/hyperrogue/wiki/Palace) and the [Dungeon](https://github.com/zenorogue/hyperrogue/wiki/Dungeon).
 
+### Reptile Bridge
+
+<img src="https://i.imgur.com/Flfa5y5.png" align="left" width=200px/>
+
+A Reptile Bridge is a non-blocking tile similar to a [Reptile Floor](https://github.com/zenorogue/hyperrogue/wiki/Walls#Reptile-Floor) that occurs when a reptile is pushed into [water](https://github.com/zenorogue/hyperrogue/wiki/Walls#water).  When the reptile awakens the tile returns to being water.  Other than that a Reptile bridge behaves exactly like a reptile floor. 
+
+### Reptile Floor
+
+<img src="https://i.imgur.com/VoRX4fP.png" align="right" width=200px>
+
+Reptile Floor is a non-blocking tile that occurs naturally in [Reptiles](https://github.com/zenorogue/hyperrogue/wiki/Reptiles), but will also appear if a [reptile](https://github.com/zenorogue/hyperrogue/wiki/Reptiles#Reptile) occupies the same space as a [chasm](https://github.com/zenorogue/hyperrogue/wiki/Walls#chasm). After a set number of turns a Reptile Floor will become a chasm, spawning a new reptile. You can tell how many turns are left until this happens by hovering over the tile.  Tiles with less than 5 turns left will begin to flash red and a tile that will become a reptile on the next turn will flash yellow.
+
+The number of turns left will increase to 255 if the player, an ally, or an enemy steps on the Reptile Floor.
+
+When a [Slime Beast](https://github.com/zenorogue/hyperrogue/wiki/Alchemists-Lab) replaces a Reptile floor with a new tile (even if that tile is another reptile floor), a reptile will appear.  If the space is already occupied by another enemy the reptile will not appear and instead it will count as the player killing a reptile.
 
 ### Sea Border
-Sea Borders Behave exactly the same as great walls, except that they generate on the borders between aquatic lands and have alternating one or two cell wide gaps between each wall.
+Sea Borders behave exactly the same as great walls, except that they generate on the borders between aquatic lands and have alternating one or two cell wide gaps between each wall.
 
 ### Slime
 
@@ -39,10 +54,10 @@ When a red or blue slime is destroyed by an orb such as the [Orb of Flash](https
 
 #### Green and Yellow
 
-The Green and Yellow slimes are a non-blocking wall type that does not occur through normal play.  Both render and behave identical to no wall.
+The Green and Yellow slimes are a non-blocking wall type that does not occur through normal play.  Both will render identically to no wall.  They also behave just like no-wall in most cases.  The only difference is in the [Land of Eternal Motion](https://github.com/zenorogue/hyperrogue/wiki/Land-of-Eternal-Motion) green and yellow slime will not become a chasm when stepped on.
 
 ### Trapdoor
-Trapdoors are non-blocking walls that turn into [chasms](https://github.com/zenorogue/hyperrogue/wiki/Walls#chasm) when stepped on. Appears in [Land of Eternal Motion](https://github.com/zenorogue/hyperrogue/wiki/Land-of-Eternal-Motion), [Zebra](https://github.com/zenorogue/hyperrogue/wiki/Zebra), [Palace](https://github.com/zenorogue/hyperrogue/wiki/Palace), and [Irradiated Field](https://github.com/zenorogue/hyperrogue/wiki/Irradiated-Field)
+Trapdoors are non-blocking walls that turn into [chasms](https://github.com/zenorogue/hyperrogue/wiki/Walls#chasm) when stepped on. Trapdoors appear in [Zebra](https://github.com/zenorogue/hyperrogue/wiki/Zebra), [Palace](https://github.com/zenorogue/hyperrogue/wiki/Palace), and [Irradiated Field](https://github.com/zenorogue/hyperrogue/wiki/Irradiated-Field).  Trapdoors do not actually appear in the [Land of Eternal Motion](https://github.com/zenorogue/hyperrogue/wiki/Land-of-Eternal-Motion) however No Wall behaves like a trapdoor in that land making it seem like the land is filled with trapdoors.
 
 ### Tree
 Trees come in three types: small, big, and indestructable. Small trees get cut down in one hit, big trees get cut down in two hits, and indestructable trees cannot be cut down. Trees appear in [Warped Coast](https://github.com/zenorogue/hyperrogue/wiki/Warped-Coast), [Carribean](https://github.com/zenorogue/hyperrogue/wiki/Carribean), [Dry Forest](https://github.com/zenorogue/hyperrogue/wiki/Dry-Forest), [Overgrown Woods](https://github.com/zenorogue/hyperrogue/wiki/Overgrown-Woods), [Galapagos](https://github.com/zenorogue/hyperrogue/wiki/Galapagos), [Haunted Woods](Haunted-Woods) and [Irradiated Field](https://github.com/zenorogue/hyperrogue/wiki/Irradiated-Field)
