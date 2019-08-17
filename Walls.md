@@ -54,7 +54,11 @@ When a red or blue slime is destroyed by an orb such as the [Orb of Flash](https
 
 #### Green and Yellow
 
-The Green and Yellow slimes are a non-blocking wall type that does not occur through normal play.  Both will render identically to no wall.  They also behave just like no-wall in most cases.  The only difference is in the [Land of Eternal Motion](https://github.com/zenorogue/hyperrogue/wiki/Land-of-Eternal-Motion) green and yellow slime will not become a chasm when stepped on.
+The Green and Yellow slimes are a non-blocking wall type that does not occur through normal play.  Both will render identically to no wall.  They also behave just like no-wall in most cases.  The only difference is in lands where the behavior of No Wall is modified.
+
+- In the [Land of Eternal Motion](https://github.com/zenorogue/hyperrogue/wiki/Land-of-Eternal-Motion) green and yellow slime will not become a chasm when stepped on.
+
+- In the [Living Fjord](https://github.com/zenorogue/hyperrogue/wiki/Living-Fjord) green and yellow slime will remain as they are even when more than half of their neighbors are water.
 
 ### Trapdoor
 Trapdoors are non-blocking walls that turn into [chasms](https://github.com/zenorogue/hyperrogue/wiki/Walls#chasm) when stepped on. Trapdoors appear in [Zebra](https://github.com/zenorogue/hyperrogue/wiki/Zebra), [Palace](https://github.com/zenorogue/hyperrogue/wiki/Palace), and [Irradiated Field](https://github.com/zenorogue/hyperrogue/wiki/Irradiated-Field).  Trapdoors do not actually appear in the [Land of Eternal Motion](https://github.com/zenorogue/hyperrogue/wiki/Land-of-Eternal-Motion) however No Wall behaves like a trapdoor in that land making it seem like the land is filled with trapdoors.
