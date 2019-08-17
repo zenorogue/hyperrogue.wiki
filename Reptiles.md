@@ -21,6 +21,8 @@ Since Reptiles can only be stunned by an attack and cannot be killed with chasms
 
 - Reptiles will die if pushed into a [Fire](https://github.com/zenorogue/hyperrogue/wiki/Walls#Fire), [Eternal Fire](https://github.com/zenorogue/hyperrogue/wiki/Minefield) or [Lava](https://github.com/zenorogue/hyperrogue/wiki/Volcanic-Wasteland).
 
+- A sleeping reptile can be killed if its tile is turned into slime while something else is standing on it.
+
 ## Mechanics
 
 **Reptiles** is made up of two different walk-able floor tiles and interspersed with chasms.  Two floor tiles are the **Reptile Floor** and another unnamed tile with no special properties.  The two tiles are visually distinct with the reptile floor having two black dots that resemble eyes.  The Reptile floor is also notably thinner when viewed in Escher/3D or Plain/3D.
@@ -33,7 +35,7 @@ Dodecahedra spawn on the slate grey mundane tiles (slate grey tiles are always m
 However you can also:
 
 
-* Replace the chasms with slime by killing a [Slime Beast](https://github.com/zenorogue/hyperrogue/wiki/Alchemists-Lab)
+* Replace the chasms with slime by killing a [Slime Beast](https://github.com/zenorogue/hyperrogue/wiki/Alchemists-Lab) (take care as sliming reptile floor will cause the reptile to awaken though it will be stunned for two turns)
 
 * Replace the chasms using the [Orb of Matter](https://github.com/zenorogue/hyperrogue/wiki/Orbs#Matter)
 
