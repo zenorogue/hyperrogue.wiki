@@ -11,7 +11,7 @@ Ice walls are basic walls that block movement, but melt into empty space if thei
 https://github.com/zenorogue/hyperrogue/wiki/Blizzard)
 
 ### Living Wall and Living Floor
-Living walls and Living floor are special walls that appear in the [Living Cave](https://github.com/zenorogue/hyperrogue/wiki/Living-Cave) and the [Emerald Mine](https://github.com/zenorogue/hyperrogue/wiki/Emerald-Mine). Living wall is impassible and living floor is passable. Living wall turns into living floor if there are more floor tiles than wall tiles, and living floor turns into wall if there are more wall tiles than floor tiles.
+Living walls and Living floor are special walls that appear in the [Living Cave](https://github.com/zenorogue/hyperrogue/wiki/Living-Cave) and the [Emerald Mine](https://github.com/zenorogue/hyperrogue/wiki/Emerald-Mine). Living wall is impassible and living floor is passable. Living wall turns into living floor if there are more floor tiles than wall tiles adjacent to it, and living floor turns into wall if there are more wall tiles than floor tiles adjacent to it.
 
 ### Pressure Plate
 <img src="https://i.imgur.com/3hFwDV1.png" width=400px align="right"/>
