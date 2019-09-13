@@ -15,9 +15,9 @@ Hyperbolic geometry is the default geometry that HyperRogue starts with, its nam
 
 Hyperbolic geometry differs from Euclidean geometry in one key aspect: given a line and a point, there are infinitely many lines that cross the point while not touching the line.
 
-Alternatively, you could have lines that meet up at an infinitely far away point, on the horizon, but the distance between these lines approaches zero, which is less than the width of one tile, so it's not very suitable for HyperRogue. They still diverge in the other direction, however.
-
 As a result of this, lines that don't intersect in hyperbolic geometry have a point where they are closest, and then diverge from each other in both directions. It's important to note that the lines are still straight - it's the nature of the geometry that makes them diverge, and not the lines themselves curving.
+
+Alternatively, you could have lines that meet up at an infinitely far away point, on the horizon, but the distance between these lines approaches zero, which is less than the width of one tile, so it's not very suitable for HyperRogue. They still diverge in the other direction, however.
 
 The [Crossroads](Crossroads) and the Great Walls show us that straight lines in hyperbolic geometry can fit together quite tightly, while never running into each other. The Great Walls don't curve in any way, but the geometry makes them diverge from each other nonetheless.
 
