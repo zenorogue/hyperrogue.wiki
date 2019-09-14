@@ -21,7 +21,7 @@ Alternatively, you could have lines that meet up at an infinitely far away point
 
 The [Crossroads](Crossroads) and the Great Walls show us that straight lines in hyperbolic geometry can fit together quite tightly, while never running into each other. The Great Walls don't curve in any way, but the geometry makes them diverge from each other nonetheless.
 
-The [Land of Eternal Motion](Land-of-Eternal-Motion) shows us that because of this, if you're running in a straight line and someone wants to run parallel to you like the Running Dogs do, they will have to run in a curve that constantly curves towards your line, because if they tried to run in a parallel line, their line would diverge from yours. The dogs run at the same speed as you, but their path is longer.
+The [Land of Eternal Motion](Land-of-Eternal-Motion) shows us that if you're running in a straight line and someone wants to run parallel to you like the Running Dogs do, they will have to run in a curve that constantly curves towards your line, because if they tried to run in a parallel line, their line would diverge from yours. The dogs run at the same speed as you, but their path is longer.
 
 [R'Lyeh](R'Lyeh) and the [Temple of Cthulhu](Temple-of-Cthulhu) show us that there are infinitely large circular shapes which curve in just the right amount to close up at the horizon. These are called [horocycles](Shapes#Horocycles). If they were any less curved, they would be hypercycles - curved lines like the ones that Running Dogs have to run to chase you, but if they were any more curved, they would simply be huge circles.
 
