@@ -3,15 +3,68 @@ When you get 10 treasure in a [land](https://github.com/zenorogue/hyperrogue/wik
 The spawn rate numbers stated in the description of the orb will look something like this: 75%/800
 This means that every 800th tile generated, an orb of that type will have a 75% chance to spawn there. There is some oddity to this, so even if an orb has a 100%/800 spawn rate, you won't necessarily see them as often as you generate 800 tiles. More treasure increases the percent, but does not affect the tile count.
 
-If you collect 50 of a treasure, its description will reach 100%/(orbs tile count). If you get over 50 treasures, then that percentage will increase over 100%, but this may or may not be just a graphical issue. **citation needed**
+If you collect 50 of a treasure, its description will reach 100%/(orbs tile count). If you get over 50 treasures, then that percentage will increase over 100%, but this does not increase the orb spawn rate further.
 
 # Table of Contents
 
+Orbs marked with a "-" do not have wiki sections yet.
+
 - [Flash](Orbs#Flash)
-- [Frog](Orbs#Frog)
+- [Life-](Orbs#Life)
+- [Shielding-](Orbs#Shielding)
+- [Ferocity-](Orbs#Ferocity)
 - [Safety](Orbs#Safety)
-- [Thorns](Orbs#Thorns)
+- [Storms-](Orbs#Storms)
+- [Speed-](Orbs#Speed)
+- [Friendship-](Orbs#Friendship)
+- [Discord-](Orbs#Discord)
+- [Love-](Orbs#Love)
+- [Frog](Orbs#Frog)
+- [Phasing-](Orbs#Phasing)
 - [Vaulting](Orbs#Vaulting)
+- [Empathy-](Orbs#Empathy)
+- [Warp-](Orbs#Warp)
+- [Fish-](Orbs#Fish)
+- [Sword-](Orbs#Sword)
+- [Time-](Orbs#Time)
+- [Choice-](Orbs#Choice)
+- [Water-](Orbs#Water)
+- [Teleport-](Orbs#Teleport)
+- [Dragon-](Orbs#Dragon)
+- [Matter-](Orbs#Matter)
+- [Energy-](Orbs#Energy)
+- [Gravity-](Orbs#Gravity)
+- [Recall-](Orbs#Recall)
+- [Nature-](Orbs#Nature)
+- [Thorns](Orbs#Thorns)
+- [Aether-](Orbs#Aether)
+- [Earth-](Orbs#Earth)
+- [Dead Orb-](Orbs#Dead_Orb)
+- [Undeath-](Orbs#Undeath)
+- [Invisibility-](Orbs#Invisibility)
+- [Space-](Orbs#Space)
+- [Lava-](Orbs#Lava)
+- [Domination-](Orbs#Domination)
+- [Shell-](Orbs#Shell)
+- [Luck-](Orbs#Luck)
+- [Freedom-](Orbs#Freedom)
+- [Stunning-](Orbs#Stunning)
+- [Sword II-](Orbs#Sword)
+- [Air-](Orbs#Air)
+- [Winter-](Orbs#Winter)
+- [Slaying-](Orbs#Slaying)
+- [Mind-](Orbs#Mind)
+- [Intensity-](Orbs#Intensity)
+- [Trickery-](Orbs#Trickery)
+- [Bull-](Orbs#Bull)
+- [Horns-](Orbs#Horns)
+- [Slashing-](Orbs#Slashing)
+- [Beauty-](Orbs#Beauty)
+- [Summoning-](Orbs#Summoning)
+- [Stone-](Orbs#Stone)
+- [Yendor-](Orbs#Yendor)
+- [Change-](Orbs#Change)
+- [Fire-](Orbs#Fire)
 
 ## Flash
 
