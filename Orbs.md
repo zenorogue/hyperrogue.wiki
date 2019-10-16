@@ -65,6 +65,7 @@ Orbs marked with a "-" do not have wiki sections yet.
 - [Yendor-](Orbs#Yendor)
 - [Change-](Orbs#Change)
 - [Fire-](Orbs#Fire)
+
 Not in main game:
 - [Triangle-](Orbs#Triangle)
 - [Magnetism-](Orbs#Magnetism)
