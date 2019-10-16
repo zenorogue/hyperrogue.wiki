@@ -1,0 +1,5 @@
+The **Minefield** is a land unlocked at 30 treasures. The treasure is the **bomberbird egg**, and the native orb is the [Orb of Friendship](https://github.com/zenorogue/hyperrogue/wiki/Orbs#friendship). 
+## Features
+The Minefield contains empty cells and mines. Stepping on an empty cell will uncover it, and stepping on a mine will cause it to explode, setting all adjacent cells to eternal fires, and causing adjacent mines to explode, usually resulting in a game over. Each uncovered cell has a dot on it that tells how many mines are next to it. You need to use this information to navigate the minefield and avoid stepping on mines. More mines will appear if you have more bomberbird eggs.
+## Enemies
+* **Bomberbird**: A flying enemy that drops a mine on death. They start spawning if you collect 20 or more eggs. Backtracking will cause some existing eggs to hatch and turn into bomberbirds.
