@@ -94,6 +94,7 @@ Since the Orb of Safety clears the memory of where the player has visited it wil
 
 If picked up from a [gravity land](https://github.com/zenorogue/hyperrogue/wiki/Ivory_Tower), it will place you in a crossroads with every land near you being the land you were in.
 
+If picked up from a [sub land](sub_land) or [Camelot](https://github.com/zenorogue/hyperrogue/wiki/Camelot), the Orb of Safety will take you to whichever land the sub land generates in
 ## Thorns
 
 <img src="https://media.giphy.com/media/j0kUnFzafuCWKEoH7l/giphy.gif" width=200px align="right"/>
