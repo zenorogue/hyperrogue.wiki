@@ -35,7 +35,7 @@ The Crossroads IV is always available in the [experiment with geometry menu](Geo
 
 ***Warning: Attempting to generate the Crossroads V using cheats will cause the game to hard lock with no way to close the game other than force-quitting the program.***
 
-The Crossroads V is the smallest land in the entirety of HyperRogue, occupying only four tiles, and is unlocked after collecting 300 treasures. Aside from being an intersection between three lands, it is mostly useless, as you can't explore very far with it or find many orbs or Hyperstones in it due to its small size.
+The Crossroads V is the smallest land in the entirety of HyperRogue, each section of it occupying only four tiles, and is unlocked after collecting 300 treasures. Aside from being an intersection between three lands, it is mostly useless, as you can't explore very far with it or find many orbs or Hyperstones in it due to its small size.
 
 Camelot will not generate in the Crossroads V 
 
