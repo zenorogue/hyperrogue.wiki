@@ -6,4 +6,4 @@ The Temple of Cthulu is shaped like a horodisk. Within each Temple of Cthulu, th
 
 You can not collect a Grimoire unless the number of Temples of Cthulu you are currently in is greater than the number of Grimoires you have.
 
-The spawn rates do not depend on the amount of treasures you own, instead they solely depend on the depth you are currently at. This means there is no benefit on deferring pickups until you are at desired level, the best strategy is to pick up as soon as you see one.
+Enemy spawn rates do not depend on the amount of treasures you own, instead they solely depend on the depth you are currently at. This means there is no benefit on deferring pickups until you are at desired level, the best strategy is to pick up as soon as you see one.
