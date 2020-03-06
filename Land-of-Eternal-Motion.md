@@ -18,5 +18,12 @@ While running in a straight line is a good start it can be improved on.  Running
 
 Once you have dogs on both sides however this strategy stops working.  You have to either revert to just regular running in a straight line or try and lose some dogs on one side using a [Great Wall](https://github.com/zenorogue/hyperrogue/wiki/Great-Wall).
 
+#### Wall hugging
+Despite the fact that you cannot normally visit any tile more than once in the Land of Eternal Motion, it is possible to collect treasure while still returning to the land from which you entered.  This can be useful if you are employing a wall hugging strategy and would like to return to the wall.
+
+To do this we follow our advanced running in a straight line strategy, keeping all the dogs to one side.  Once you have collected enough treasures, you make a sharp turn almost completely folding back on your path keeping all the dogs on the same side.  You can then follow your path back to the wall.  Due to the hyperbolic geometry you can keep turning while you do this allowing you to continue to employ the advanced running in a straight line strategy.
+
+Once you make it back to the starting wall, you will not be able to enter in the hole you came out of.  However you will likely be able to enter into the hole next to it.  It is thus important to make sure this hole is available before you start the strategy.
+
 ### History
 The Land of Eternal Motion was added in [version 3.0](https://github.com/zenorogue/hyperrogue/wiki/Versions#3.0)
