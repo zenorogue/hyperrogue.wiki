@@ -18,7 +18,7 @@ How many dogs will spawn when picking up a turquoise is based on how many turquo
 
 After the player has collected 6 turquoise hunting dogs will begin to "regroup".  Regrouping dogs will have yellow eyes and will flee the player as best as they can.  Regrouping dogs do not actually "regroup" and will not return.
 
-Once the player has collected 20 turquoise hunting dogs will begin spawning in the pursuit state without the player having to pick up any items.  This coincides with the turquoises spawning fewer and fewer dogs.
+Once the player has collected 18 turquoise hunting dogs will begin spawning in the pursuit state without the player having to pick up any items.  This coincides with the turquoises spawning fewer and fewer dogs.
 
 ## Strategy
 
