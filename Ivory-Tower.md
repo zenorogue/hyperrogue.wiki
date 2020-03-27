@@ -1,3 +1,5 @@
+<img src="https://i.imgur.com/8MQI3de.png" width=400px align="left"/>
+
 > Powerful wizards claimed this part of the world, to perform their magical experiments in peace and solitude. They have changed the direction of gravity, to make it even harder for intruders to reach them.
 
 The **Ivory Tower** is a [gravity land](https://github.com/zenorogue/hyperrogue/wiki/Ivory-Tower#Gravity) unlocked by collecting 30 $$$. It is the first gravity land unlocked Each Ivory Tower has only one great wall. Gravity points towards this great wall, so one cell is higher up than another if it is farther away from the great wall (counted in number of cells). "Floor" cells that are a odd number of steps away from the great wall are colored light grey, and floor cells that are an even number of steps away are colored dark grey.
