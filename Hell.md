@@ -1,4 +1,4 @@
-<a href="https://imgur.com/1jRcENK"><img src = "https://i.imgur.com/1jRcENK.png" width=300px align="left"/></a>
+<a href="https://i.imgur.com/419S37y.png"><img src = "https://i.imgur.com/419S37y.png" width=300px align="left"/></a>
 
 > A land filled with demons and sulfur.  Abandon all hope ye who enter here!
 
@@ -6,7 +6,7 @@ Hell is a land unlocked by collecting 10 treasures in 9 different lands.  Its tr
 
 ## Enemies
 
-<a href="https://imgur.com/a/uS38JD0"><img src = "https://i.imgur.com/vJOype7.png" width=200px align="right"/></a>
+<a href="https://i.imgur.com/SFrTFUi.png"><img src = "https://i.imgur.com/SFrTFUi.png" width=200px align="right"/></a>
 
 ### Lesser Demon
 
@@ -16,7 +16,7 @@ The Lesser Demon is an enemy native to **Hell**.  It can only move every other t
 
 Lesser Demons cannot drown and will instead become [Demon Sharks](Cocytus#Demon-Shark).
 
-<a href="https://imgur.com/a/rHGirjp"><img src="https://i.imgur.com/A1DqvzB.png" width=200px align="right"/></a>
+<a href="https://i.imgur.com/CYKvats.png"><img src="https://i.imgur.com/CYKvats.png" width=200px align="right"/></a>
 
 ### Greater Demon
 
