@@ -16,6 +16,7 @@ The HyperRogue world is divided into different **lands**, which are separated fr
 - [Land of Eternal Motion](https://github.com/zenorogue/hyperrogue/wiki/Land-of-Eternal-Motion)
 - [Mirror Land](https://github.com/zenorogue/hyperrogue/wiki/Mirror-Land)
 - [Ocean](https://github.com/zenorogue/hyperrogue/wiki/Ocean)
+- [Palace](Palace)
 - [Reptiles](https://github.com/zenorogue/hyperrogue/wiki/Reptiles)
 - [Temple of Cthulu](https://github.com/zenorogue/hyperrogue/wiki/Temple-of-Cthulu)
 - [Zebra](https://github.com/zenorogue/hyperrogue/wiki/Zebra)
