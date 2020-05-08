@@ -5,4 +5,4 @@ The Palace is made of radius-3 rooms, separated by branching corridors. The gate
 * **Palace Guard**: An enemy that has base 2HP (increases with more hypersian rugs) and is pushed and stunned for 3 turns on attack.
 * **Fat Guard**: An enemy that has base 3 HP (increases with more hypersian rugs) and is sunned for 2 turns after attack.
 * **Skeleton**: An enemy that can't be killed directly, but can be pushed and stunned by attacking it.
-* **Vizier**: An enemy that can be attacked by walking away from it. Unlocks the [Palace Quest] after death.
+* **Vizier**: An enemy that can be attacked by walking away from it. Unlocks the [Palace Quest](Palace_Quest) after death.
