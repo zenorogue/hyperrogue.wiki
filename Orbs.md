@@ -78,7 +78,7 @@ The Orb of Flash is native to the [icy land](https://github.com/zenorogue/hyperr
 
 When you have charges of flash, if you make an illegal move or attack an enemy, it will activate. Every tile within two tiles of you will be affected. Monsters of any type will be killed (only the parts of multi-tile monsters that are affected will be damaged). Walls in the affected area will be removed.
 
-The Orb of Flash is a "one shot orb" meaning that it will be completely depleted on use unless the player has an [Orb of Energy](Energy).
+The Orb of Flash is a "one shot orb" meaning that it will be completely depleted on use unless the player has an [Orb of Energy](Orbs#Energy).
 
 ## Frog
 
