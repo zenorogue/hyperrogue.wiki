@@ -31,7 +31,7 @@ Each mutant fruit gives you one point. Collecting 10 mutant fruit unlocks the [o
 
 Although simple strategically, excellent tactical awareness is necessary to do well in the Clearing.
 
-- When entering the clearing, use a [forest troll](Overgrown-Woods#Natives) to block the path back to the overgrown woods.
+- When entering the clearing, use a [forest troll](Overgrown-Woods#Natives) or cut a tree adjacent only to a heptagon to block the path back to the overgrown woods.
 - If forest trolls leak into the clearing, kill them on unmarked cells. This will give you a temporary positional advantage.
 - Avoid the boundary between the clearing and the overgrown woods to prevent other mutant ivies from entering it. If one does, run.
 - Always be aware of where the center of the horodisk is by tracing ancestor sequences with your eyes. When collecting treasure, move steadily towards the center, even if it means occasionally destroying mutant fruit (since more will spawn). This will prevent the mutant ivy from wrapping around you. If it starts to wrap around, keep moving towards the center until you hit an ancestor killing the part that wrapped around you, or run straight away. When leaving the clearing run straight away from the ivy until you return to the overgrown woods. This should be simple since you are faster than it while in the clearing.
