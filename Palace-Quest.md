@@ -11,6 +11,7 @@ Inside a designated cell a Princess will spawn, with all doors closed and only o
 The Princess is a tough ally that will follow you once you unlock her cell. After rescuing her, she will be unarmed, but will arm herself from the stunned guard adjacent to her. From thereon, she is similar in behavior to a [Golem](Orbs#Life), but with the following diffences:
 - She has 4 HP, and will be stunned for 6 turns upon a hit. While stunned, she is generally cannot be hit again.
 - Once you are outside of the Palace, orbs of love will start spawning which will resurrect or heal a Princess.
+- Some gameplay interactions will instantly kill the Princess, like falling into a pit, burning in the fire, drowning, being crushed by a gate, etc.
 - She can use boats
 
 ### Strategy and Tactics
