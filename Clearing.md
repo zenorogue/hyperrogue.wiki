@@ -4,7 +4,7 @@
 
 The **Clearing** is a [subland](Lands) of the [Overgrown Woods](Overgrown-Woods). It is unlocked by collecting 5 [mutant saplings](Overgrown-Woods). The treasure is the **mutant fruit** (`%` in ASCII), and the native orb is the [orb of freedom](Orbs#Freedom).
 
-The land is shaped like a [horodisk](Shapes#horocycles), and the boundary between it and the Overgrown Forest consists of [trees](Trees). All cells in the clearing are identical floor cells. Mutant fruit disappear when not adjacent to a mutant ivy segment.
+The land is shaped like a [horodisk](Shapes#horocycles), and the boundary between it and the Overgrown Forest consists of [trees](Trees). All cells in the clearing are identical floor cells. Mutant fruit disappear when not adjacent to a mutant ivy segment. Going deeper inside the clearing increases spawn rate for the mutant fruit.
 
 ### Natives
 
@@ -15,7 +15,7 @@ The land is shaped like a [horodisk](Shapes#horocycles), and the boundary betwee
 > *What is freedom for you? A situation where you can walk wherever you want? Or a situation when you do not have to work, since you have as much tasty food as you want?*
 > *Well, this creature has chosen the second option.  It won't be happy if you destroy its prison.*
 
-The giant fox is a basic enemy. Killing them increases treasure spawn rate in the Clearing.
+The giant fox is a basic enemy. Killing them does not increase treasure spawn rate in the Clearing.
 
 #### Mutant Ivy of the Clearing
 
