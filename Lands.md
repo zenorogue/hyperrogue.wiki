@@ -12,6 +12,7 @@ The HyperRogue world is divided into different **lands**, which are separated fr
 - [Hell](https://github.com/zenorogue/hyperrogue/wiki/Hell)
 - [Hunting Ground](https://github.com/zenorogue/hyperrogue/wiki/Hunting-Ground)
 - [Jelly Kingdom](https://github.com/zenorogue/hyperrogue/wiki/Jelly-Kingdom)
+- [Icy Land](https://github.com/zenorogue/hyperrogue/wiki/Icy-Land)
 - [Ivory Tower](https://github.com/zenorogue/hyperrogue/wiki/Ivory-Tower)
 - [Land of Eternal Motion](https://github.com/zenorogue/hyperrogue/wiki/Land-of-Eternal-Motion)
 - [Mirror Land](https://github.com/zenorogue/hyperrogue/wiki/Mirror-Land)
