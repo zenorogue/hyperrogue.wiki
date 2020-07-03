@@ -5,7 +5,7 @@ The HyperRogue world is divided into different **lands**, which are separated fr
 > This list is currently missing some items. You can help by expanding it.
 
 - [Alchemist Lab](https://github.com/zenorogue/hyperrogue/wiki/Alchemist-Lab)
-- Brown Islands
+- [Brown Island](https://github.com/zenorogue/hyperrogue/wiki/Brown-Island)
 - [Crossroads](https://github.com/zenorogue/hyperrogue/wiki/Crossroads)
 - [Caribbean](https://github.com/zenorogue/hyperrogue/wiki/Caribbean)
 - [Clearing](https://github.com/zenorogue/hyperrogue/wiki/Clearing)
