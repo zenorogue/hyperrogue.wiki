@@ -111,6 +111,14 @@ While active the player model is shown holding a green saw similar to the hedgeh
 
 <img src="https://media.giphy.com/media/YSAs2u9M7VCfeLuYi2/giphy.gif" width=200px align="right"/>
 
-The Orb of Vaulting is an orb native to [reptiles](https://github.com/zenorogue/hyperrogue/wiki/Reptiles).  It starts with a 45 turn duration, with an additional 40 turns for every Orb of Vaulting picked up while it is active, and is capped at a 77 turn duration.  It allows you to spend 3 duration to "jump over" an adjacent monster.  If the monster is on a tile with an even number of sides this means moving to the tile opposite the tile you start on.  If the monster is on a tile with an odd number of sides this means moving to either of the two tiles adjacent to the opposite vertex.
+The Orb of Vaulting is an orb native to [reptiles](https://github.com/zenorogue/hyperrogue/wiki/Reptiles).  It starts with a 45 turn duration, with an additional 40 turns for every Orb of Vaulting picked up while it is active, and is capped at a 77 turn duration.  It is a ranged orb, which means the player activates it by scrolling and pressing "t" or Shift-clicking the desired cell.  It allows you to spend 5 charges to "jump over" an adjacent monster.  If the monster is on a tile with an even number of sides this means moving to the tile opposite the tile you start on.  If the monster is on a tile with an odd number of sides this means moving to either of the two tiles adjacent to the opposite vertex.
 
 Jumping over an enemy counts as attacking that enemy meaning that it kills enemies your attacks kill, stuns enemies your attacks stun, and cannot be used on enemies you cannot attack.  Enemies like [reptiles](https://github.com/zenorogue/hyperrogue/wiki/Reptiles#Reptile) or skeletons that would be knocked back are not knocked back by the Orb of Vaulting.
+
+## Choice
+
+[no image yet]
+
+The Orb of Choice is the orb native to the Brown Islands.  It starts with 60 charges, which is also its maximum charge level.  It is a passive effect Orb.  It has no effect until the player collects another Orb.  Then, the Orb of Choice will be completely drained, and a duplicate of the second Orb will appear in the same spot.  The player can collect this second orb by moving off the tile and then back on.  The Orb of Choice can duplicate another Orb of Choice, but has no effect on Dead Orbs and Orbs of Yendor.
+
+In the [Orb Strategy Mode](https://github.com/zenorogue/hyperrogue/wiki/Orb_Strategy_Mode), activating an Orb of Choice followed by any other Orb from the inventory will not spend a use of the latter Orb. This does not affect Orbs of the Mirror.
