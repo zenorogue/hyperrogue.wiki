@@ -6,5 +6,5 @@ The Palace is made of radius-3 rooms, separated by branching corridors. The gate
 ## Enemies
 * **Palace Guard**: An enemy that has base 2HP (increases with more hypersian rugs) and is pushed and stunned for 3 turns on attack.
 * **Fat Guard**: An enemy that has base 3 HP (increases with more hypersian rugs) and is sunned for 2 turns after attack.
-* **Skeleton**: An enemy that can't be killed directly, but can be pushed and stunned by attacking it. It can be killed by closing a gate on it, or by pushing it into a chasm. Unlocks the [Ruined City](Ruined City) after death.
-* **Vizier**: An enemy that can be attacked by walking away from it. Unlocks the [Palace Quest](Palace Quest) after death.
+* **Skeleton**: An enemy that can't be killed directly, but can be pushed and stunned by attacking it. It can be killed by closing a gate on it, or by pushing it into a chasm. Unlocks the [Ruined City](Ruined-City) after death.
+* **Vizier**: An enemy that can be attacked by walking away from it. Unlocks the [Palace Quest](Palace-Quest) after death.
