@@ -1,12 +1,10 @@
-<img src="https://i.imgur.com/8MQI3de.png" width=400px align="left"/>
+<img src="https://i.imgur.com/8MQI3de.png" width=400px align="right"/>
 
 > Powerful wizards claimed this part of the world, to perform their magical experiments in peace and solitude. They have changed the direction of gravity, to make it even harder for intruders to reach them.
 
-The **Ivory Tower** is a [gravity land](https://github.com/zenorogue/hyperrogue/wiki/Ivory-Tower#Gravity) unlocked by collecting 30 $$$. It is the first gravity land unlocked Each Ivory Tower has only one great wall. Gravity points towards this great wall, so one cell is higher up than another if it is farther away from the great wall (counted in number of cells). "Floor" cells that are a odd number of steps away from the great wall are colored light grey, and floor cells that are an even number of steps away are colored dark grey.
+The **Ivory Tower** is a [gravity land](https://github.com/zenorogue/hyperrogue/wiki/Ivory-Tower#Gravity) unlocked by collecting 30 $$$. Each Ivory Tower has only one Great Wall. The Ivory Tower is a gravity land, so moves away from the Great Wall are restricted. The Ivory tower has many platforms and ladders. Ladders can be entered and exited like floor cells, but are always considered stable.
 
-The Ivory tower has many platforms, which are out made out of walls, and ladders. Ladders can be entered and exited like floor cells, but are always considered stable.
-
-The treasure is the **Ivory Figurine**.
+The treasure is the **Ivory Figurine**. Treasures only spawn on ladders or one cell above a platform.
 
 ### Gravity
 
@@ -23,4 +21,15 @@ Any action a flying creature takes is compatible with gravity, ignoring the abov
 
 ### Unlocks and Achievements
 
-Each Ivory Figurine is worth 1 $$$. (Todo: list lands with Ivory Figurines as an unlock requirement)
+The Ivory Tower is unlocked by collecting 30 $$$.
+
+The Orb unlocked is the Orb of Matter, which is a ranged Orb that lets you create temporary walls (or bridges, if on water or chasms). Each use drains half of the charges and the wall lasts for as many turns as spent charges.
+
+Collecting 10 Ivory Figurines unlocks the **Yendorian Forest**. There are three more lands that are unlocked with 5 Ivory Figurines and one other type of treasure:
+- The **Free Fall** is unlocked with 5 Figurines and 5 Phoenix Feathers (from the Land of Eternal Motion).
+- The **Dungeon** is unlocked with 5 Figurines and 5 Hypersian Rugs (from the Palace).
+- The **Lost Mountain** is unlocked with 5 Figurines and 5 Rubies (from the Jungle).
+
+
+### Strategy and Tactics
+- Since Gargoyles create walls, it is possible to be surrounded by walls. Therefore, you should avoid long corridors at high treasure counts.
