@@ -1,14 +1,19 @@
-<img src="https://i.imgur.com/ztfIWMy.png" width=400px align="left"/>
+<img src="https://i.imgur.com/ztfIWMy.png" width=400px align="right"/>
 
 > *The Alchemists produce magical potions from pools of blue and red slime.  You can go through these pools, but you cannot move from a blue pool to a red pool or vice versa.*
 
-The **Alchemist Lab** is a starter land unlocked from the start of the game.  In the Alchemist lab all tiles are either [red slime]() or [blue slime](), although some tiles may have an item (an [orb](https://github.com/zenorogue/hyperrogue/wiki/Orbs) or treasure).  The treasure is **Elixir of Life** (represented by `!` in ASCII), and the native orb is the [Orb of Speed](https://github.com/zenorogue/hyperrogue/wiki/Orbs#Speed).  The only native enemy is the [Slime Beast](https://github.com/zenorogue/hyperrogue/wiki/Alchemist-Lab#Slime-Beast)
+The **Alchemist Lab** is a land unlocked from the start of the game.  In the Alchemist lab almost all tiles are **slime**, which comes in two colors, red and blue. Moving from one color to the other is not allowed. Tiles that have an item (an [orb](https://github.com/zenorogue/hyperrogue/wiki/Orbs) or treasure) do not have slime.  Picking up the item causes the tile to become the slime color of the player's previous tile.
+
+The treasure is **Elixir of Life**, which is yellow and triangular (represented by `!` in ASCII), and the native orb is the [Orb of Speed](https://github.com/zenorogue/hyperrogue/wiki/Orbs#Speed).  The only native enemy is the [Slime Beast](https://github.com/zenorogue/hyperrogue/wiki/Alchemist-Lab#Slime-Beast).
 
 # Unlocks
+The Alchemist Lab is a basic land, so it is always unlocked.
 
-10 Elixir of life are required from the **Alchemist Lab** in order to access [Reptiles](https://github.com/zenorogue/hyperrogue/wiki/Reptiles), the [Jelly Kingdom](https://github.com/zenorogue/hyperrogue/wiki/Jelly-Kingdom), or the [Volcanic Wasteland](https://github.com/zenorogue/hyperrogue/wiki/Volcanic-Wasteland).
+10 Elixir of life are required from the **Alchemist Lab** in order to access [Reptiles](https://github.com/zenorogue/hyperrogue/wiki/Reptiles), the [Jelly Kingdom](https://github.com/zenorogue/hyperrogue/wiki/Jelly-Kingdom), and the [Volcanic Wasteland](https://github.com/zenorogue/hyperrogue/wiki/Volcanic-Wasteland).
 
-# Slime Beast
+# Monsters
+
+## Slime Beast
 
 <img src="https://i.imgur.com/JXWwjd6.png" width=300px align="right"/>
 
@@ -18,7 +23,7 @@ A slime beast's color is determined by the color it is standing on.  It will be 
 
 When a slime beast is killed it will change nearby tiles to be the same as the tile it was standing on.  For example a blue slime beast will change nearby tiles to be blue slime.  This will destroy any items as well.
 
-## Colorless Slime Beast
+### Colorless Slime Beast
 
 <img src="https://i.imgur.com/yaDan7a.png" width=300px align="right"/>
 
