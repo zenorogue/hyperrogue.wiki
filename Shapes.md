@@ -27,6 +27,7 @@ Lands which involve equidistant curves include:
 
 Lands which involve circles include:
 * Camelot
+* Hive
 * Icy Land
 
 ### Horocycles
