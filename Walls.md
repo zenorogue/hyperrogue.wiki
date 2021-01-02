@@ -18,7 +18,7 @@ Living walls and Living floor are special walls that appear in the [Living Cave]
 
 Pressure plates are a non-blocking wall type. There are two types of pressure plates, opening plates and closing plates. Opening plates have a green outline and closing plates have a red outline.  When stepped on by a player or non-flying enemy opening plates will open doors that have any tile up to three tiles away from the plate, while closing plates will close the doors in the same fashion.
 
-They appear in the [Palace](https://github.com/zenorogue/hyperrogue/wiki/Palace) and the [Dungeon](https://github.com/zenorogue/hyperrogue/wiki/Dungeon).
+They appear in the [Palace](https://github.com/zenorogue/hyperrogue/wiki/Palace) and in the [Dungeon](https://github.com/zenorogue/hyperrogue/wiki/Dungeon).
 
 ### Reptile Bridge
 
