@@ -10,7 +10,7 @@ Killing a Rock Troll counts towards unlocking [Trollheim](https://github.com/zen
 
 # Features
 
-Every tile in the Living Cave is either a living floor or a living wall. Each turn, every tile changes its type to match the majority surrounding it. Items (such as Gold and Orbs) count as 3 floors, while dead Rock Trolls count as 5 walls.
+Every tile in the Living Cave is either a living floor or a living wall, initially generated randomly. Each turn, every tile changes its type to match the majority surrounding it. Items (such as Gold and Orbs) count as 3 floors, while dead Rock Trolls count as 5 walls.
 
 # Native Enemies
 
