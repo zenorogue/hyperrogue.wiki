@@ -21,3 +21,4 @@ Also unlike most other lands, monster spawn rate is dependent on your depth with
 * **Cultist**: Basic enemy.
 * **Fire Cultist**: Throws fire at the player when less than 3 tiles away, turning into a regular Cultist after doing so.
 * **Cult Leader**: Same as a Cultist, but is able to push big statues of Cthulhu behind himself.
+* **Tentacle**: Multi-tile monster similar to the Sandworm. Moves once every 2 turns. If injured, withdraws one tile per turn, unlike Sandworms.
