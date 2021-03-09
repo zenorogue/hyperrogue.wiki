@@ -8,6 +8,6 @@ The Ocean's coasts are costal regions that connect the Sea areas to other lands,
 
 ### Sea
 
-The sea areas of the Ocean are filled with water, and connect to other lands with [Sea Borders](https://github.com/zenorogue/hyperrogue/wiki/Walls#sea-border). Pirates are the main enemy in the sea, and spawn with boats and occasionally orbs of Safety. Acid gulls, Sharks, and Albatross also frequently occur in the sea, despite not being native to that area. Enemy spawn frequency depends on the number of Ambers collected, but
+The sea areas of the Ocean are filled with water, and connect to other lands with [Sea Borders](https://github.com/zenorogue/hyperrogue/wiki/Walls#sea-border). Pirates are the main enemy in the sea, and spawn with boats and occasionally orbs of Safety. Acid gulls, Sharks, and Albatross also frequently occur in the sea, despite not being native to that area. Enemy spawn frequency depends on the number of Ambers collected, even though they do not spawn in the sea, only at the coasts
 
 If the [Orb of Yendor](Orb-of-Yendor) has been unlocked, small islands with keys will spawn in the sea.
