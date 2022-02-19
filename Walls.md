@@ -1,5 +1,8 @@
 **Walls** are special tiles that appear in the game. They usually block movement, and some do special things
 
+### No Wall
+"No Wall" is the name for the kind of wall which represents regular floor cells. These generally have no special properties, with some exceptions such as the Land of Eternal Motion when they all behave as if they were trapdoors.
+
 ### Chasm
 Chasms are walls that appear in a lot of lands. They block movement, but you can push pushable monsters into them. They are made when a [trapdoor](https://github.com/zenorogue/hyperrogue/wiki/Walls#trapdoor) is walked on. Appears in [Land of Eternal Motion](https://github.com/zenorogue/hyperrogue/wiki/Land-of-Eternal-Motion), [Zebra](https://github.com/zenorogue/hyperrogue/wiki/Zebra), [Palace](https://github.com/zenorogue/hyperrogue/wiki/Palace), [Reptiles](https://github.com/zenorogue/hyperrogue/wiki/Reptiles), [Windy Plains](https://github.com/zenorogue/hyperrogue/wiki/Windy-Plains), [Dragon Chasms](https://github.com/zenorogue/hyperrogue/wiki/Dragon-Chasms), and [Irradiated Field](https://github.com/zenorogue/hyperrogue/wiki/Irradiated-Field)
 
